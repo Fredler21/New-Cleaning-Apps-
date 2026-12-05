@@ -12,6 +12,7 @@ export const posts: Post[] = [
     tags: ["quick wins", "odor control", "bathroom"],
     excerpt: "Listerine turns up in a lot of cleaning advice, and some of it is genuinely good while some of it will stain a countertop. The thymol and eucalyptol that make the amber original an antiseptic are doing real work on odor-causing bacteria; the blue and whitening versions add dyes you do not want near light surfaces. Here is which uses hold up, where the internet oversells it, and the exact amounts and dwell times that separate a hack that works from one that disappoints.",
     coverImage: "/uploads/13-mind-blowing-listerine-hacks.jpg",
+    coverAlt: "A bottle of original Listerine mouthwash on a white bathroom counter beside a clear spray bottle and a gray microfiber cloth, under a round mirror",
     printable: {
       id: "what-cleans-what-card",
       title: "Free Printable: The What Cleans What Card",
@@ -75,6 +76,7 @@ export const posts: Post[] = [
     tags: ["deep clean", "weekend", "routine"],
     excerpt: "Most of the time spent cleaning a bathroom is spent waiting or backtracking, not scrubbing. Spraying one surface, waiting for it, wiping it, then starting the next one means you pay every dwell time separately. Batching those dwell times so every cleaner works at once is the single change that cuts the job roughly in half. None of this involves a gadget or a miracle spray, just the order you work in and where you stop wasting motion.",
     coverImage: "/uploads/7-game-changing-ultra-cleaning-hacks.jpg",
+    coverAlt: "A bright open-plan living room and white kitchen with glossy floors, with a mop bucket and cleaning supplies set out on the floor",
     supplies: ["All purpose spray cleaner", "Degreaser (for kitchen grease and soap scum)", "Six or more microfiber cloths in two colors", "A stiff detail brush for grout and corners", "Baking soda", "White vinegar", "Disinfectant wipes", "An extendable duster or a microfiber cloth on a long handle", "Rubber gloves", "An empty laundry basket for clearing clutter"],
     steps: [
       { title: "Clear the room before you open a single bottle", body: "The first time I actually timed myself, I realized I was losing minutes weaving around clutter with a wet cloth in my hand. Now I walk in with an empty laundry basket and drop in everything that does not live in that room. Shoes, mugs, mail, the phone charger from three weeks ago. It takes me about three minutes for a bathroom and closer to eight for a living room. Do not sort as you go, just collect and set the basket by the door. Sorting is a separate task and it will swallow your momentum if you let it start now. The point is a clear surface so every wipe lands on the counter instead of shoving a hairbrush around. This pass also tells you where the real work is, so you are not surprised by baked on grime halfway through. I also use this trip to open a window or flip on the vent fan, since I know the degreaser is coming next and I would rather the air already be moving. One concrete thing I learned: pull small rugs and bath mats out of the room entirely and hang them over a railing, because they hide half the floor you need to reach and they trap the dust you are about to knock down. If you find yourself carrying an item to another room, resist it. That single trip becomes three, and suddenly you are folding laundry instead of cleaning the bathroom you walked in to clean. Expect the room to look briefly worse, emptier and starker, which is exactly what you want before the actual work starts." },
@@ -121,6 +123,7 @@ export const posts: Post[] = [
     tags: ["kitchen", "laundry", "odor control"],
     excerpt: "Baking soda is the most over-recommended product in cleaning, which is a shame, because it is genuinely excellent at three specific jobs and mediocre at most of the others people use it for. It is a mild abrasive and an odor neutralizer, not a degreaser, which is why a squirt of dish soap quietly beats it on grease every time. Here is where it earns its place, the amounts and dwell times each job actually needs, and the surfaces it will dull over time.",
     coverImage: "/uploads/14-ways-to-use-baking-soda-in-your-house.jpg",
+    coverAlt: "A white bowl heaped with baking soda on a white kitchen counter in front of the sink and faucet",
     supplies: ["A large box of plain baking soda (I went through about two pounds in a month)", "Warm water", "A soft non scratch sponge", "A measuring spoon", "A couple of microfiber cloths", "An old toothbrush", "White vinegar (used separately, never combined in a sealed container)", "A stiff bristled brush for the oven racks", "Aluminum foil for the silver trick", "Rubber gloves"],
     steps: [
       { title: "Make a scrubbing paste for the kitchen sink", body: "I mix three tablespoons of baking soda with one tablespoon of warm water until it holds together like wet sand. On my stainless steel sink, where a dull gray film had built up for months, a soft sponge with this paste in slow circles cleared it in about two minutes. The grit is mild enough that it does not leave scratch marks the way a green scrubby pad does. Work in the direction of the brushed grain on stainless steel rather than in tight circles, because circular strokes can leave faint swirl marks that catch the light. Rinse well, then dry the whole basin with a cloth right away. The drying is the part most people skip, and it is what stops fresh water spots from forming. For a stain ring at the waterline, I leave the paste sitting for ten minutes before I touch it, and for a really stubborn ring I add a second coat rather than pressing harder. It works the same on white porcelain, where I found it lifted coffee and tea stains that had settled into the glaze. One troubleshooting note: if the surface still looks hazy after you dry it, you left powder behind in a low spot or around the drain flange, so wipe once more with a clean damp cloth and then a dry one. Expect a sink that looks evenly bright rather than mirror shiny, since baking soda cleans and refreshes but does not polish metal to a gleam." },
@@ -172,6 +175,7 @@ export const posts: Post[] = [
     tags: ["quick wins", "glass", "bathroom"],
     excerpt: "I have cleaned with a single jug of white vinegar for about nine years now, and along the way I ruined a marble windowsill and pitted a cheap chrome faucet learning where it actually belongs. Here are the eight jobs it genuinely does better than the pricey sprays under my sink, with the exact soak times and quantities that made the difference. I am not going to pretend it is magic. It is a weak acid, roughly 5 percent acetic acid and 95 percent water, and once you understand that one fact you can predict where it will shine and where it will let you down. It dissolves mineral scale and cuts light grease beautifully, and it does almost nothing for disinfecting or for baked on carbon. I have organized these from the single best use to the honest warning at the end, and I am blunt about the two places it flat out failed me so you do not repeat my mistakes.",
     coverImage: "/uploads/8-incredible-vinegar-hacks.jpg",
+    coverAlt: "A clear spray bottle of vinegar solution beside a polished chrome kitchen faucet and a sparkling cut-glass tumbler",
     printable: {
       id: "what-cleans-what-card",
       title: "Free Printable: The What Cleans What Card",
@@ -255,6 +259,7 @@ export const posts: Post[] = [
     excerpt:
       "The brown bottle in the bathroom cabinet is one of the cheapest cleaners you can buy, and most of it gets used on scraped knees and then forgotten for two years. Hydrogen peroxide is genuinely good at a specific set of jobs: whitening grout, lifting protein stains like blood and sweat, killing mildew on a shower liner, and disinfecting a counter without leaving a film. It is also useless at a few things people insist it does, and it quietly stops working long before the bottle is empty. Here are 16 uses that hold up, with quantities and dwell times, the surfaces to keep it away from, and the ten second test that tells you whether your bottle is still alive.",
     coverImage: "/uploads/16-hydrogen-peroxide-cleaning-hacks.jpg",
+    coverAlt: "A white bottle labeled hydrogen peroxide next to a stack of folded white towels on a counter",
     printable: {
       id: "what-cleans-what-card",
       title: "Free Printable: The What Cleans What Card",
@@ -272,11 +277,11 @@ export const posts: Post[] = [
       "A non metallic bowl for mixing paste",
       "Masking tape and a marker for dating the bottle"
     ],
+    background: {
+      title: "First, understand why it works, because it explains every limit below",
+      body: "Hydrogen peroxide is water with an extra oxygen atom attached, and that extra atom is loosely held. When peroxide meets organic material, that bond breaks and releases oxygen, which is the fizzing you see. Those freed oxygen radicals are what break apart the coloured compounds in a stain and damage the cell walls of mold and bacteria. Then the peroxide becomes plain water. That single mechanism explains almost everything else on this page. It explains why peroxide is excellent on organic stains like blood, sweat, wine and mildew, and mediocre on grease, which is not a colour problem but an oily film that needs a detergent to lift. It explains why it fizzes on a wound and does nothing visible on a clean counter. It explains why it leaves no residue, since the by products are water and oxygen. And it explains why light and heat ruin it, because both speed up that same breakdown while the bottle sits in storage rather than on the stain."
+    },
     steps: [
-      {
-        title: "First, understand why it works, because it explains every limit below",
-        body: "Hydrogen peroxide is water with an extra oxygen atom attached, and that extra atom is loosely held. When peroxide meets organic material, that bond breaks and releases oxygen, which is the fizzing you see. Those freed oxygen radicals are what break apart the coloured compounds in a stain and damage the cell walls of mold and bacteria. Then the peroxide becomes plain water. That single mechanism explains almost everything else on this page. It explains why peroxide is excellent on organic stains like blood, sweat, wine and mildew, and mediocre on grease, which is not a colour problem but an oily film that needs a detergent to lift. It explains why it fizzes on a wound and does nothing visible on a clean counter. It explains why it leaves no residue, since the by products are water and oxygen. And it explains why light and heat ruin it, because both speed up that same breakdown while the bottle sits in storage rather than on the stain."
-      },
       {
         title: "Whiten shower grout with a peroxide and baking soda paste",
         body: "Stir 3% peroxide into baking soda until the mix is about as thick as toothpaste, roughly three tablespoons of soda to one of peroxide as a starting ratio. Spread it along the grout lines with a gloved finger or an old toothbrush so the lines are covered rather than merely damp, then leave it 30 to 60 minutes and scrub with a stiff grout brush before rinsing. The paste matters more than the peroxide alone here, for two reasons. Baking soda is a mild abrasive, so it gives the brush something to bite with, and the paste holds the peroxide against a vertical surface long enough to work instead of running down the wall in ten seconds. Do not let the paste dry to a crust, which happens fast in a warm bathroom and leaves you scrubbing off dried soda on top of the original stain. If it starts going chalky, mist it with a little more peroxide. Grout that is gray from soap film usually improves dramatically. Grout stained by an old leak or growing mold from inside will only lighten, and that is a repointing job rather than a cleaning one."
@@ -385,6 +390,8 @@ export const posts: Post[] = [
     excerpt:
       "I deep cleaned the same shower twice in one week once with my old routine and once with these ten methods applied in the right sequence. The difference wasn't even close. Here's what changed and the daily habit that eliminated most of my scrubbing for good.",
     coverImage: "/uploads/12-shower-cleaning-hacks.jpg",
+    coverAlt: "A glass shower door with a squeegee hanging from it in a white tiled bathroom",
+    pinImage: "/uploads/12-shower-cleaning-hacks.jpg",
     beforeAfter: {
       src: "/before-after/shower-stall.jpg",
       alt: "A shower cubicle stained with rust and soap scum beside the same cubicle cleaned white",
@@ -437,6 +444,7 @@ export const posts: Post[] = [
     tags: ["budget", "quick wins", "routine"],
     excerpt: "Dollar store cleaning supplies split cleanly into two groups, and knowing which is which saves real money. Commodity chemicals and tools, meaning baking soda, vinegar, spray bottles, and microfiber, are the same product at a fraction of the price because there is nothing to differentiate. Pre-mixed sprays are where the savings disappear, because the cheap ones are mostly water. Here is what is worth buying, what to leave on the shelf, and the reasoning behind each call.",
     coverImage: "/uploads/5-dollar-store-hacks-you-should-know.jpg",
+    coverAlt: "A black metal shelving unit stocked with labeled bins, baskets and cleaning bottles, with a broom and mop beside it",
     supplies: ["White vinegar, one gallon jug", "Baking soda, one 16 oz box", "Empty spray bottles with adjustable nozzles", "Microfiber cloths, one multipack", "Rubber gloves", "A cheap plastic caddy or shower tote", "A permanent marker for labeling bottles", "Dish soap for the degreasing bottle"],
     steps: [
       { title: "Fill spray bottles and mix your own cleaner", body: "The first thing I grabbed was a two pack of empty spray bottles for a dollar. Before buying, I squeezed each trigger about ten times right there in the aisle, because the cheapest ones stiffen up and tire out your hand fast. I filled one bottle with a 1 to 1 mix of white vinegar and water for glass and countertops, and a second with about one teaspoon of dish soap in two cups of warm water for greasy stovetop splatter. The vinegar mix cut through the cloudy film on my bathroom mirror in one pass, no streaks once I buffed it dry with a dry microfiber. Let the vinegar sit for about thirty seconds on stuck grime before wiping, since acid needs contact time to work. Skip vinegar on natural stone like granite or marble, and on unsealed grout, since the acid dulls the finish and etches the surface permanently. Use the soapy bottle there instead. A mistake I made early on was mixing a huge batch of the vinegar spray and letting it sit for weeks, and the diluted version does start to smell flat and lose punch, so I now mix about two cups at a time and refill as needed. If your glass still looks hazy after buffing, you are almost always using too much solution, so mist lightly, because a soaked cloth just smears residue around. Expect the vinegar bottle to become your workhorse for mirrors, windows, chrome fixtures, and sealed counters, and expect the soapy bottle to handle the greasy jobs vinegar cannot cut on its own." },
@@ -483,6 +491,7 @@ export const posts: Post[] = [
     tags: ["deep clean", "education", "safety"],
     excerpt: "I believed most of these myths for years, and two of them left permanent marks on surfaces in my own house. This is the honest version of what I got wrong, why the popular advice fails, and the two safety myths that actually send people to the emergency room. I have kept the failures in here on purpose, because the mistakes taught me more than the wins did, and a myth is only dangerous while you still trust it.",
     coverImage: "/uploads/30-cleaning-myths-you-should-be-wary-of.jpg",
+    coverAlt: "Several blue and clear spray bottles of cleaner lined up on a kitchen counter",
     supplies: ["Microfiber cloths (keep a few dark ones for testing dust, and separate ones for glass)", "Glass cleaner or a simple mix of water and dish soap", "White vinegar (for the right jobs only, never on stone)", "A cheap kitchen timer or your phone timer for dwell times", "Nitrile or rubber gloves", "A working bathroom or range fan for ventilation", "A soft bristle brush and a few toothpicks for tight spots", "A small spray bottle you can label so cleaners never get confused"],
     steps: [
       { title: "Myth: more product means a cleaner surface", body: "This is the one I still catch myself doing. For years I soaked the counter until it dripped, thinking a heavy dose worked harder. It does the opposite. Extra cleaner cannot rinse away fully, so it dries into a thin sticky film that grabs dust within a day. Here is a test that convinced me. Spray half your usual amount on one half of the kitchen counter and your normal amount on the other, wipe both the same way, then run a dry finger across each the next morning. The lightly cleaned side stayed slick and clean. The heavy side felt tacky and had already collected a gray haze. A pea sized amount of dish soap in a spray bottle of water handles most counters. The product only cleans where it actually touches the surface. The rest just sits there attracting the next round of grime. The mechanism is simple once you see it. Surfactants lift soil, but they also hold onto it, so any residue you leave behind is basically pre glued dust. If a surface already feels tacky, the fix is not more cleaner, it is a plain water rinse and a dry buff to strip the film off. On floors this matters even more, because a heavy mop leaves a dull sticky layer that shows every footprint. I now dilute floor cleaner to about half the bottle's suggested strength and my tile stays clean about twice as long between mops. Less product, wiped thoroughly and buffed dry, beats a heavy dose every single time." },
@@ -533,6 +542,7 @@ export const posts: Post[] = [
     tags: ["kitchen", "quick wins", "deep clean"],
     excerpt: "I have kept a squeeze bottle of watered down Dawn next to my stove for about three years now, and honestly it beats every dedicated degreaser spray I have paid real money for. Below are the uses that earned a permanent spot in my kitchen, plus the two places people swear Dawn works where it quietly fails. I will tell you the one that cost me a good cast iron skillet before I learned better. None of this is fancy. It is one bottle of soap doing about nine jobs, and once you dial in the dilution and the timing, most of these become two minute habits rather than weekend projects. I have tried to be honest throughout, including the moments where Dawn is the wrong tool and something plainer works better.",
     coverImage: "/uploads/11-dawn-dish-soap-hacks-for-greasy-kitchens.jpg",
+    coverAlt: "A bottle of Dawn dish soap on a gas stovetop beside the burner grates and a folded cloth",
     supplies: ["Dawn dish soap (the original blue, not the scented citrus one)", "Warm water", "A clean spray bottle, ideally 16 ounces with an adjustable nozzle", "Two or three microfiber cloths", "A soft bristled brush or an old toothbrush", "Baking soda", "Rubber gloves", "A kettle for boiling water", "A lint free cloth for drying glass and stainless steel"],
     steps: [
       { title: "Mix the everyday degreasing spray first", body: "This is the base for half the other steps, so make it once. I add about 10 drops of original blue Dawn to a 16 ounce spray bottle, then fill the rest with warm water. Warm matters. Cold water leaves the soap sitting in a clear layer at the bottom that never really blends, which is the usual explanation when a homemade degreaser feels weak for no obvious reason. Swirl it, do not shake it hard, or you get a bottle of foam instead of liquid. Set the nozzle to stream rather than mist. On a vertical backsplash a stream lands where you aim it, while a mist drifts onto everything nearby, including the food on your counter. One bottle lasts me roughly three weeks of nightly wipe downs, which works out to a few cents a week. A word on strength. Ten drops in 16 ounces is deliberately weak, because a weak solution rinses clean and a strong one leaves a film that attracts dust. If a job resists, do not dump in more soap, just let the spray dwell longer or hit it a second time. I label the bottle with a marker so nobody in the house mistakes it for glass cleaner, and I mix a fresh batch rather than topping off an old one, because warm tap water sitting for weeks can grow a faint funk. If yours ever smells off or looks cloudy beyond the soap, empty it, rinse the bottle, and start over. Expect a clear, slightly slippery liquid that foams lightly when you wipe. That light foam is the sign you got the ratio right." },
@@ -614,6 +624,7 @@ export const posts: Post[] = [
     excerpt:
       "The machines that clean everything else in the house are usually the last things in it to get cleaned, and a washer is the one appliance that can develop a smell while doing its job perfectly. Most laundry room problems come down to three things: residue building up where water sits, lint collecting where air is supposed to move, and a filter almost nobody knows exists. Here is a 30 minute routine that covers the weekly reality, the two jobs that need doing a few times a year instead, and the reason a front loader starts smelling in the first place.",
     coverImage: "/uploads/9-laundry-room-cleaning-hacks-that-actually-save-time.jpg",
+    coverAlt: "A tidy laundry room with a washer and dryer under shelves of folded towels and detergent bottles",
     beforeAfter: {
       src: "/before-after/laundry-room.jpg",
       alt: "A cluttered laundry room with washing across the floor beside the same room tidy",
@@ -733,6 +744,7 @@ export const posts: Post[] = [
     excerpt:
       "My kitchen sink smelled no matter how often I cleaned it until I figured out what I was actually missing. The fix wasn't a new product; it was addressing three different sources at once. Here's what finally worked and the one mistake that kept the smell coming back.",
     coverImage: "/uploads/10-kitchen-sink-detox-hacks-for-odor-free-results.jpg",
+    coverAlt: "A stainless steel kitchen sink with a dish brush, lemons, a sponge and soap bottles arranged around it",
     // Photo above the method, same as the other posts carrying real photos.
     sectionOrder: ["supplies", "photos", "steps", "proTips", "faq"],
     photos: [
@@ -788,6 +800,7 @@ export const posts: Post[] = [
     tags: ["bathroom", "deep clean", "weekend"],
     excerpt: "A bathroom can pass a white glove test and still not feel like a hotel bathroom, because shine is only half of it. The other half is odor control and a handful of edges nobody thinks to wipe, including the toilet base, the door handle, and the underside of the seat hinges. Here are the 15 steps that close that gap, including the one that fixes most bathroom smell.",
     coverImage: "/uploads/15-bathroom-deep-clean-hacks-for-hotel-level-shine.jpg",
+    coverAlt: "A hotel-style bathroom vanity with a lit mirror, folded white towels and a marble counter",
     // See the note on the toilet post: photos go above the method, not below it.
     sectionOrder: ["supplies", "photos", "steps", "proTips", "faq"],
     photos: [
@@ -867,6 +880,8 @@ export const posts: Post[] = [
     tags: ["budget", "quick wins", "routine"],
     excerpt: "Most people clean when something already looks filthy, then blame laziness for the gap in between. The likelier culprit is distance. The supplies sit in one crowded cabinet three rooms from the mess, and that walk is enough to talk anyone out of a two minute job. Six small room specific kits, each parked where the mess actually happens, remove the trip entirely. Here is what goes in each of the six, what every kit needs regardless of the room, which products must never share a caddy, and what to buy versus what is already somewhere in the house.",
     coverImage: "/uploads/6-budget-cleaning-kits-you-can-build-in-20-minutes.jpg",
+    coverAlt: "Spray bottles, sponges and a scrub brush laid out on a beige background, seen from above",
+    pinImage: "/uploads/6-budget-cleaning-kits-you-can-build-in-20-minutes.jpg",
     supplies: ["Six small caddies or bins (dollar store plastic totes work fine)", "Eight to ten spray bottles", "A multipack of microfiber cloths in at least four colors", "A scrub brush, a grout brush, and a toilet brush", "Rubber gloves (a few pairs)", "White vinegar, baking soda, and hydrogen peroxide", "Dish soap (Dawn or similar)", "A stain remover pen and color safe oxygen bleach", "Sticker labels and a permanent marker", "A squeegee and a lint roller"],
     steps: [
       { title: "The kitchen kit that lives under the sink", body: "This is the kit I built first, and it is the one that changed my habits the most. Into a narrow plastic caddy I put a spray bottle mixed with one teaspoon of Dawn to two cups of warm water, two microfiber cloths (I use green ones so they never wander into the bathroom), a stiff scrub brush, a roll of paper towels, and one pair of rubber gloves. The whole thing cost me about four dollars because I already had the dish soap. The single most important decision is where it sits. Push it to the back of the cabinet and you will dig for it twice a week. Stand it in the front section, nearest the door, and you will grab it after every meal. That front position is the entire trick. The mild soap solution is safe on sealed granite, laminate, stainless steel, and painted cabinet fronts, but keep it off unsealed stone and never let water pool on a wood butcher block. One troubleshooting note from experience: a Dawn and water spray goes cloudy and starts to smell after about two weeks, so I mix a fresh small batch rather than filling a giant bottle. The first month I overfilled the bottle, it sat unused, and I had to dump sour water down the drain. Now I make maybe six ounces at a time. What changed for me was concrete. Instead of letting cooked on grease harden overnight, I wipe the stove while the pan is still soaking, because the cloth is right there." },
@@ -959,6 +974,7 @@ export const posts: Post[] = [
     excerpt:
       "You are already late, the coffee is going cold, and there is a version of you that would happily deal with the counter right now. That version does not have eleven minutes. What follows are tasks that genuinely fit in the gaps of a normal morning, each with the reason it works and the mistake that turns it into a longer job. They are sorted by one rule most morning routines get backwards: do the things you will walk past at six in the evening, not the things that are technically dirtiest.",
     coverImage: "/uploads/18-quick-wins-for-busy-mornings.jpg",
+    coverAlt: "A notepad checklist on a kitchen counter next to folded orange and green microfiber cloths in morning light",
     supplies: [
       "Microfiber cloths, one kept in each room you clean",
       "All purpose spray",
@@ -1083,6 +1099,8 @@ export const posts: Post[] = [
     tags: ["deep clean", "routine", "education"],
     excerpt: "I have decluttered my apartment at least four times, and three of those times the mess crept back within two weeks. The version that finally held was the one where I stopped treating decluttering and cleaning as two separate chores and paired them shelf by shelf. Instead of gutting the whole place and then cleaning what was left, I cleared a surface, wiped it while it was empty, and reloaded only the keepers, one small zone at a time. That single change turned a dreaded weekend marathon into a set of 30 minute sessions I could actually finish. Here is exactly what I did differently across ten pairings, the exact dwell times and quantities that worked, where each hack quietly underperforms, and the one habit that undoes almost everyone.",
     coverImage: "/uploads/20-declutter-clean-pairing-hacks.jpg",
+    coverAlt: "A white entryway with a patterned rug and a row of wicker baskets under a framed picture",
+    pinImage: "/uploads/20-declutter-clean-pairing-hacks.jpg",
     supplies: ["Four labeled bins or boxes (Keep, Donate, Trash, Relocate)", "A roll of painter's tape and a marker for labels", "Microfiber cloths (at least three, ideally color coded by room)", "All purpose cleaner", "A vacuum with a crevice tool", "Rubber gloves", "A small plastic tray for under sink pipes", "A phone timer", "A spray bottle of plain white vinegar diluted 1 to 1 with water for glass and light limescale", "A roll of wipeable shelf liner"],
     steps: [
       { title: "Pick the one room that makes you tense, and finish it", body: "Attempting a whole apartment cleanout in one afternoon is how you end up bouncing between the bedroom, the kitchen, and the hall closet, with every room half torn apart by evening and nothing finished. Pick instead the single space that makes your shoulders climb toward my ears when I walk past it. For me that is usually the kitchen counter. I close the door, snap a before photo on my phone, and set a timer for 30 minutes. Finishing one room completely does two things. It gives you a clean space to rest your eyes on, and it proves to your brain that this is doable. The photo matters more than it sounds. On the days I did not feel like continuing, scrolling back to that before shot was what got me moving again. A concrete tip on scope: if a full room feels like too much, shrink the target to a single zone you can genuinely finish inside the 30 minutes, like one countertop run or one nightstand, rather than the whole bedroom. The goal is one completely finished patch, not four started ones. If the timer goes off and you are not done, do not bail mid pile. Set it for one more 10 minute round and close that zone out, because a half sorted counter is worse than the one you started with. Expect the first session to feel slower than you want. The speed comes later, once your keep or toss instincts warm up. What you should have at the end is one space that is fully sorted, wiped, and reloaded, plus a before photo you can compare against." },
@@ -1165,6 +1183,7 @@ export const posts: Post[] = [
     excerpt:
       "Most people file WD-40 under squeaky hinges and forget it exists. It is better understood as a solvent that happens to come in an aerosol can, which is why it clears a soap scum film that bathroom sprays slide straight off. It is also the wrong answer for a long list of jobs people reach for it on, it leaves an oily film that has to be washed off, and on a shower floor that film is slippery enough to matter. Here are eight cleaning jobs it genuinely handles, with dwell times and technique for each, the surfaces where it does permanent damage, and why it works when a dedicated cleaner does not.",
     coverImage: "/uploads/8-easy-wd40-cleaning-hacks.jpg",
+    coverAlt: "A hand holding a can of WD-40 over a bathroom faucet, with a blue microfiber cloth on the counter",
     supplies: [
       "WD-40 Multi-Use Product, ideally the can with the flip up straw",
       "A stack of clean microfiber cloths, at least four",
@@ -1175,11 +1194,11 @@ export const posts: Post[] = [
       "A dry buffing cloth for the final pass",
       "A small stiff nylon brush for textured surfaces"
     ],
+    background: {
+      title: "What WD-40 actually is, because it explains every use below",
+      body: "The name is short for Water Displacement, 40th formula, and that is the honest description of the product. It is a blend of petroleum solvents with a small amount of light oil, packaged as an aerosol. It is not grease, and it is not a long term lubricant, which is why mechanics get irritated when people treat it as one. Understanding that changes what you point it at. As a solvent, it dissolves things that are oily, waxy or greasy, and it creeps into tight gaps and under corrosion because it is thin. That is why it clears soap scum, adhesive residue, crayon wax and scuff rubber, and why it frees a seized screw. It also explains what it cannot do. It is not an acid, so it does not dissolve limescale the way vinegar or citric acid does, and where it appears to remove lime it is really lifting the greasy soap film binding those minerals to the surface so they wipe away. And it leaves a thin oil film behind, every single time, which is the part most articles never mention and the part that decides whether a job ends well."
+    },
     steps: [
-      {
-        title: "What WD-40 actually is, because it explains every use below",
-        body: "The name is short for Water Displacement, 40th formula, and that is the honest description of the product. It is a blend of petroleum solvents with a small amount of light oil, packaged as an aerosol. It is not grease, and it is not a long term lubricant, which is why mechanics get irritated when people treat it as one. Understanding that changes what you point it at. As a solvent, it dissolves things that are oily, waxy or greasy, and it creeps into tight gaps and under corrosion because it is thin. That is why it clears soap scum, adhesive residue, crayon wax and scuff rubber, and why it frees a seized screw. It also explains what it cannot do. It is not an acid, so it does not dissolve limescale the way vinegar or citric acid does, and where it appears to remove lime it is really lifting the greasy soap film binding those minerals to the surface so they wipe away. And it leaves a thin oil film behind, every single time, which is the part most articles never mention and the part that decides whether a job ends well."
-      },
       {
         title: "Clear soap scum off a glass shower door",
         body: "This is the job that converts skeptics, and the reason is chemistry rather than marketing. Soap scum is not dirt. It is largely the fatty acids from soap reacting with calcium and magnesium in hard water, which produces a waxy, greasy layer bonded to the glass. Most bathroom sprays are water based and detergent forward, so they sit on top of a waxy film and slide off it, which is why a door can defeat several different products in a row. A solvent goes at the wax directly. Mist a thin coat across the glass, wait about two minutes, then wipe top to bottom in straight vertical strokes with a dry microfiber cloth. Thin is the operative word: a heavy coat takes far longer to remove than it does to apply. Then, and this part is not optional, wash the glass with warm water and dish soap and dry it. Skipping the wash leaves an oily film that grabs dust, streaks in daylight, and runs down onto the shower floor. Doing this once a month stops the film re establishing rather than fighting it once a year. A few things change the result. Work on dry glass rather than a door still wet from a shower, because water sitting on the surface keeps the solvent from reaching the wax underneath. Use a fresh cloth for the second pass, since the first one is now loaded with dissolved scum and will simply redistribute it. If the glass still looks hazy after washing, the haze that remains is almost certainly etching or mineral deposit rather than soap film, and that needs an acid or, if the glass is genuinely etched from years of hard water, it does not come back at all. Knowing which of those two you are looking at saves a lot of pointless scrubbing, and the test is simple: soap film feels slightly slick or waxy under a dry fingertip, while etching feels like rough, dry glass."
@@ -1266,6 +1285,7 @@ export const posts: Post[] = [
     excerpt:
       "I dealt with cockroaches after moving above a restaurant not an easy starting condition and tested every method here under genuine high-pressure circumstances. Here's what actually controlled the infestation and the single mistake that made everything significantly worse before it improved.",
     coverImage: "/uploads/10-best-ways-to-combat-cockroaches.jpg",
+    coverAlt: "A cockroach on a white kitchen counter with cleaning spray bottles in the background",
     supplies: ["Boric acid", "Caulk gun", "Spray bottle", "Baking soda", "Essential oils", "Gloves"],
     steps: [
       { title: "Eliminate all food sources immediately", body: "Cockroaches survive on crumbs, grease, and food residue that humans overlook. Wipe down all kitchen countertops, stovetops, and dining surfaces every night before bed. Store all open food in airtight containers cereal boxes, chip bags, and pet food are prime targets. Sweep the kitchen floor daily, paying special attention to the areas under the stove, refrigerator, and kitchen table where crumbs collect invisibly. Even a thin film of cooking grease on the stovetop is a feast for roaches. A steam cleaner strips that film off the stovetop, the range hood and the gap beside the stove, and it reaches the crevices a cloth skips. {{box:dupray-neat|Top Pick}} Taking away their food supply is the single most effective long-term strategy because cockroaches will not stay where there is nothing to eat. The interior of small appliances is a frequently missed food source: toaster crumb trays, the space under the coffee maker's drip tray, and the area inside the toaster oven accumulate significant food debris. Empty toaster crumb trays weekly and wipe the insides of toasters and toaster ovens monthly these warm, food-rich environments are prime overnight cockroach feeding areas." },
@@ -1308,6 +1328,7 @@ export const posts: Post[] = [
     tags: ["odor control", "quick wins", "routine"],
     excerpt: "I threw out every plug in and aerosol can in my house two years ago and switched to these ten methods instead. The simmer pot gets more genuine \"what is that smell, it's incredible\" comments than any candle I ever burned, and it costs almost nothing. Here is what actually holds up day after day, which tricks are overhyped, and the one habit that matters more than any fragrance you add on top.",
     coverImage: "/uploads/10-genius-ways-to-make-your-house-smell-great.jpg",
+    coverAlt: "A glass reed diffuser with lavender stems on a wooden table in warm light, with a curl of citrus peel beside it",
     printable: {
       id: "10-genius-ways-to-make-your-house-smell-great",
       title: "Free Printable: House Scent Recipe Cards",
@@ -1410,6 +1431,7 @@ export const posts: Post[] = [
     tags: ["deep clean", "quick wins", "routine"],
     excerpt: "I vacuumed the same careless way for a decade before I realized the machine was rarely the problem. Most of the dirt I was leaving behind came down to speed, a filthy filter, and using the wrong head on the wrong surface. Here are the ten vacuum tricks that actually changed what came out of my floors, my mattress, and my furniture.",
     coverImage: "/uploads/10-fascinating-vacuum-hacks-you-need-to-know.jpg",
+    coverAlt: "A canister vacuum on a hardwood floor in a living room next to a gray armchair",
     supplies: ["Vacuum cleaner with a hose and swappable attachments", "Crevice tool", "Upholstery brush attachment", "Dust brush attachment", "A pair of old pantyhose or a thin sock", "A couple of rubber bands", "Baking soda", "A few cotton balls and essential oil (lavender, lemon, or eucalyptus)", "A rubber dishwashing glove", "A dryer sheet", "Rubbing alcohol and a microfiber cloth", "A long dowel or broom handle", "A screwdriver for vent and register covers"],
     steps: [
       { title: "Recover a tiny lost item from carpet with pantyhose over the hose", body: "Drop an earring back into a plush rug and you can lose twenty minutes on your hands and knees with a phone flashlight before remembering this trick. Stretch a piece of old pantyhose or a thin sock over the open end of your vacuum hose and lock it in place with a rubber band so it cannot get sucked in. Turn the vacuum on and move slowly over the search zone in tight parallel rows, about one pass every two seconds. The suction lifts a light item like a screw, a ring setting, a contact lens case cap, or a pill off the carpet base and pins it against the fabric instead of swallowing it into the bin. You will hear a soft clink or feel the resistance change. Switch the vacuum off before you peel the item away, because the pull is surprisingly strong. For anything truly small, like a hearing aid battery, fold the pantyhose over twice for a double layer so there are no gaps at the rim where suction escapes. The one mistake I made early on was sweeping randomly and missing a patch. Work a grid instead. This only works for lightweight objects on a hard or carpeted floor. It will not lift a heavy bead lodged deep in shag, so for those, use a flashlight held low and sideways to cast a shadow first, then aim the covered hose right at it. Expect to find the item in under a minute once you slow down and cover the area methodically." },
@@ -1484,6 +1506,7 @@ export const posts: Post[] = [
     excerpt:
       "Almost nobody needs to scrub a microwave. Dried food is mostly water that has left, and steam puts enough of it back that the mess wipes away with a cloth, which is why the order of operations matters more than the product. There is also a part of the inside you should never scrub, a filter on over the range models that most owners have never removed, and a ceiling that looks fine until you point a flashlight at it. Here are twelve methods for the inside, the outside and the smell, with what each one is actually for and where it falls short.",
     coverImage: "/uploads/12-microwave-cleaning-hacks-for-a-sparkling-kitchen.jpg",
+    coverAlt: "An open microwave with a steaming bowl of water and lemon slices inside, and a cloth on the counter in front",
     supplies: [
       "White vinegar",
       "One lemon",
@@ -1495,11 +1518,11 @@ export const posts: Post[] = [
       "A wooden or plastic scraper, never metal",
       "Cotton buds for the door seal and vent slots"
     ],
+    background: {
+      title: "Why steam does the work and scrubbing does not",
+      body: "Dried food in a microwave is mostly what is left after the water has evaporated, which is why it sets like a hard varnish and why attacking it dry is slow and risks damaging the interior. Put moisture back and the whole job changes. Heating a bowl of water fills the cavity with steam, that steam condenses on every cold interior surface including the ceiling and the corners you cannot reach comfortably, and the dried food rehydrates and loses its grip. After that, a cloth removes it with almost no pressure. This is why the order of operations matters more than which product you use. Steam first, wipe second, and only then consider anything targeted for whatever is left. A handheld steam cleaner skips the bowl and the waiting, and the nozzle reaches the ceiling of the cavity and the door seal where splatter hides. {{box:dupray-neat|Top Pick}} Doing it the other way around, scrubbing first and steaming later, means working hard on the parts that would have released on their own, and it is the single reason most people find cleaning a microwave unpleasant. It also protects the appliance, since the interior is painted or enameled metal and abrasives take that surface off."
+    },
     steps: [
-      {
-        title: "Why steam does the work and scrubbing does not",
-        body: "Dried food in a microwave is mostly what is left after the water has evaporated, which is why it sets like a hard varnish and why attacking it dry is slow and risks damaging the interior. Put moisture back and the whole job changes. Heating a bowl of water fills the cavity with steam, that steam condenses on every cold interior surface including the ceiling and the corners you cannot reach comfortably, and the dried food rehydrates and loses its grip. After that, a cloth removes it with almost no pressure. This is why the order of operations matters more than which product you use. Steam first, wipe second, and only then consider anything targeted for whatever is left. A handheld steam cleaner skips the bowl and the waiting, and the nozzle reaches the ceiling of the cavity and the door seal where splatter hides. {{box:dupray-neat|Top Pick}} Doing it the other way around, scrubbing first and steaming later, means working hard on the parts that would have released on their own, and it is the single reason most people find cleaning a microwave unpleasant. It also protects the appliance, since the interior is painted or enameled metal and abrasives take that surface off."
-      },
       {
         title: "Method 1: lemon and water steam, the one to start with",
         body: "Cut a lemon in half, squeeze both halves into a microwave safe bowl with about a cup of water, and drop the spent halves in too. Heat on full power for four to five minutes until it is boiling and the window has fogged. Then leave the door closed for another five minutes, which is the part people skip and the part that does most of the work, because the steam needs time to condense and soak in. Open it, lift the bowl out with a cloth since it will be very hot, and wipe the ceiling first, then the walls, then the floor, so nothing drips onto a surface you have already done. The citric acid helps a little with grease and the smell is genuinely pleasant, which matters more than it sounds, because the version of this job you will actually repeat is the one that does not smell of vinegar. Use a glass bowl rather than plastic, and never a mug that is narrow enough to superheat."
@@ -1598,6 +1621,7 @@ export const posts: Post[] = [
     tags: ["quick wins", "budget", "bathroom"],
     excerpt: "Plain white toothpaste works as a cleaner for one reason: it is a very fine abrasive suspended in a mild detergent, which is exactly what you want for polishing soft metals and cutting hazy oxidation. That also explains where it fails and where it does damage. Here is what it genuinely cleans, how to do each job without wrecking the surface, and the four places it quietly ruins things you cannot get back.",
     coverImage: "/uploads/10-genius-toothpaste-cleaning-hacks-you-never-knew.jpg",
+    coverAlt: "A tube of toothpaste, a cloth and a ring on a bathroom counter beside a chrome faucet",
     supplies: ["Plain white toothpaste (not gel, not whitening)", "Two or three soft cotton cloths", "A microfiber cloth for buffing", "An old soft bristle toothbrush", "A small bowl of warm water", "Baking soda (for the stubborn jobs)", "A dry towel for immediate drying"],
     steps: [
       { title: "Polish tarnished silver jewelry and flatware", body: "This is the one that made me a believer. I had a sterling silver ring that had gone almost charcoal gray in the crevices, and I put a pea of plain white toothpaste on a soft cotton cloth and rubbed in small circles. Within about a minute the tarnish was lifting onto the cloth as a dark smear and the silver underneath looked genuinely bright. The mild abrasive, usually hydrated silica, is fine enough to lift the tarnish film without scratching the metal. For flatware that has gone dull sitting in a drawer, work one piece at a time and rinse under lukewarm (not hot) water, then buff dry with microfiber. Do not leave the paste to dry on the metal, because dried paste is harder to remove from etched areas than the tarnish was. For monogrammed or engraved pieces, switch to a soft toothbrush so the paste reaches the recessed lines a flat cloth skips right over. The hard rule: keep it away from pearls, opals, and any glued or plated jewelry. The abrasive scratches soft stones and can wear thin gold plate down to the base metal. Against a commercial polishing cloth or a jar of silver cream, toothpaste is faster than the cloth and gets close to the cream on final shine, at basically no cost. It is the most convincing use for toothpaste on this list." },
@@ -1646,6 +1670,7 @@ export const posts: Post[] = [
     excerpt:
       "I've tried three weekly cleaning schedules and abandoned two within a month. The version that actually held had two specific design principles the others lacked. Here's what made it sustainable and the most common reason cleaning schedules collapse within two weeks.",
     coverImage: "/uploads/the-ultimate-weekly-cleaning-schedule-for-a-spotless-home.jpg",
+    coverAlt: "A weekly planner open on a white desk with yellow rubber gloves, a teal spray bottle and folded cloths",
     printable: {
       id: "the-ultimate-weekly-cleaning-schedule-for-a-spotless-home",
       title: "Free Printable: The Weekly Cleaning Schedule",
@@ -1695,6 +1720,7 @@ export const posts: Post[] = [
     tags: ["quick wins", "bathroom", "kitchen", "budget"],
     excerpt: "Isopropyl alcohol is cheap, evaporates without residue, and disinfects at the right concentration, which makes it better than most store bought sprays for a specific set of jobs and useless for others. The concentration matters more than people expect: 70% disinfects better than 91%, while 91% is what you want for streak-free glass. Here are twelve uses worth adopting, with exact ratios and dwell times, and the finishes it will strip.",
     coverImage: "/uploads/12-genius-rubbing-alcohol-cleaning-hacks.jpg",
+    coverAlt: "A clear spray bottle and a bottle labeled rubbing alcohol on a kitchen counter with cotton pads and a cloth",
     supplies: ["Isopropyl rubbing alcohol, both 70% and 91%", "Empty spray bottles (label them)", "Lint free microfiber cloths", "Cotton pads and cotton swabs", "An old soft toothbrush", "Warm water and a little dish soap"],
     steps: [
       { title: "Mix a glass and mirror cleaner that beats the blue stuff", body: "My everyday batch is one cup of 91% isopropyl, one cup of distilled water, and one tablespoon of white vinegar in a spray bottle. I use 91% here on purpose because fast evaporation is the whole point on glass, and distilled water instead of tap because tap water minerals are what leave those faint white specks after the cloth passes. Spray a light mist, then wipe in overlapping S strokes with a dry lint free microfiber cloth. Do not flood the glass. The first time I tried this I soaked a mirror and got runs that dried into streaks worse than what I started with, so a couple of quick pulls on the trigger is genuinely enough for a bathroom mirror. On exterior windows the film is oxidized pollen and dust that pure alcohol smears rather than lifts, so for those I switch to two parts alcohol, one part water, and an extra teaspoon of dish soap, wash with that, then follow with a plain alcohol mist to clear the soap haze. Expect zero streaks even in direct afternoon sun, which is the real test since sunlight shows every miss. One honest limitation: on very greasy kitchen window glass over the stove, a single pass will not cut baked on cooking film. That needs a soapy wash first. Make a fresh batch every couple of weeks; the vinegar and alcohol do not spoil, but the ratio drifts as alcohol evaporates through a nozzle that never seals quite tight." },
@@ -1745,6 +1771,7 @@ export const posts: Post[] = [
     excerpt:
       "I moved into a home with twelve years of untreated hard water stains on shower glass, faucets, and tiles. After testing every popular method on the same heavily mineralized surfaces over six weeks, the ten approaches in this guide are ranked by what actually worked on real long term buildup, not just fresh deposits. The vinegar wrap method removed mineral crust that fifteen minute sprays could not touch, the warm vinegar trick dissolved stains roughly twice as fast as cold vinegar on the same surfaces, and one simple prevention habit reduced new staining by approximately eighty percent in the first month. Here is the exact step by step that restores foggy shower glass, calcified faucets, and stained bathroom tiles to a like new finish, plus the surfaces where vinegar will permanently etch and damage the material instead of cleaning it.",
     coverImage: "/uploads/how-to-remove-hard-water-stains-from-glass-faucets-and-tiles.jpg",
+    coverAlt: "A glass shower door covered in water spots, with a spray bottle and a folded cloth on the vanity beside it",
     beforeAfter: {
       src: "/before-after/faucet.jpg",
       alt: "A bathroom tap dulled by limescale beside the same tap polished back to bright chrome",
@@ -1806,6 +1833,7 @@ export const posts: Post[] = [
     excerpt:
       "I stopped scrubbing grout and started using dwell time instead. The baking soda and peroxide paste removed more buildup with zero brushing than 20 minutes of manual scrubbing had. Here's the method that actually works and the single step that makes the results permanent.",
     coverImage: "/uploads/how-to-clean-grout-without-scrubbing.jpg",
+    coverAlt: "White tiles with dark grout lines, with a bowl of baking soda, a spray bottle and a blue microfiber cloth laid on top",
     beforeAfter: {
       src: "/before-after/tile-grout.jpg",
       alt: "Mold-darkened grout lines on white subway tile beside the same wall with the grout back to white",
@@ -1853,6 +1881,7 @@ export const posts: Post[] = [
     excerpt:
       "I deep cleaned a severely neglected oven without commercial oven cleaner and documented every method step by step. Most worked. Here's the honest ranking of which natural approaches handle heavy buildup versus light maintenance and the daily habit that eliminates the need for any of it.",
     coverImage: "/uploads/how-to-clean-an-oven-without-harsh-chemicals.jpg",
+    coverAlt: "An open oven with its interior lit, next to a spray bottle, a bowl of baking soda, lemons and a blue cloth on the counter",
     supplies: ["Baking soda", "White vinegar", "Dish soap", "Spray bottle", "Lemon", "Microfiber cloths", "Non-scratch sponge", "Rubber gloves", "Old towels"],
     steps: [
       { title: "Make an overnight baking soda paste", body: "Mix half a cup of baking soda with enough water to form a spreadable paste about three tablespoons. Remove the oven racks and set them aside. Spread the paste over the entire interior of the oven, coating the bottom, sides, back wall, and door glass. Avoid the heating elements. The paste will turn brown as it reacts with grease and baked-on food. Close the oven door and let the paste work overnight at least 12 hours. The baking soda slowly dissolves carbonized food and grease without producing any fumes. This is the foundation of natural oven cleaning and handles even heavily neglected ovens. Apply an extra-thick layer to the oven floor where cooking drips accumulate most and have the longest baking-on time. The floor of the oven is always the most difficult area and benefits from a double coat of paste apply one layer, let it begin to dry for 10 minutes, then apply a second layer on top. The doubled thickness means the baking soda reaches deeper into carbonized residue rather than just sitting on the surface crust." },
@@ -1895,6 +1924,7 @@ export const posts: Post[] = [
     excerpt:
       "My apartment toilet had a rust-brown mineral ring nearly half an inch thick and no prior cleaning had touched it. Here's what actually worked on severe established buildup and the cheap weekly habit that prevents any ring from forming in the first place.",
     coverImage: "/uploads/remove-hard-water-stains-from-toilet.jpg",
+    coverAlt: "A white toilet in a tiled bathroom with a spray bottle, a teal cloth and a bowl of cleaner on the floor beside it",
     // Photos sit straight after the supplies list rather than below the steps.
     // The before shot is the reason someone is reading this, so it belongs
     // above the method rather than arriving as a reward at the bottom.
@@ -1920,11 +1950,11 @@ export const posts: Post[] = [
       "Hydrogen peroxide (3%)",
       "Microfiber cloths"
     ],
+    background: {
+      title: "Understand what causes hard water stains",
+      body: "Hard water stains form when water with high mineral content primarily calcium, magnesium, and iron evaporates and leaves mineral deposits behind on your toilet bowl surface. These deposits build up over time into crusty white, brown, rust-orange, or greenish rings at the waterline and under the rim where water constantly flows. The longer the minerals sit, the harder they bond to the porcelain, which is why regular toilet bowl cleaner and a quick scrub often fail to remove them. Municipal water supplies in many regions contain elevated mineral levels, and homes with well water are especially prone to this problem. Understanding that these are mineral deposits not dirt is key to choosing the right removal method, because you need acidic or abrasive solutions that dissolve or lift minerals rather than general-purpose cleaning sprays."
+    },
     steps: [
-      {
-        title: "Understand what causes hard water stains",
-        body: "Hard water stains form when water with high mineral content primarily calcium, magnesium, and iron evaporates and leaves mineral deposits behind on your toilet bowl surface. These deposits build up over time into crusty white, brown, rust-orange, or greenish rings at the waterline and under the rim where water constantly flows. The longer the minerals sit, the harder they bond to the porcelain, which is why regular toilet bowl cleaner and a quick scrub often fail to remove them. Municipal water supplies in many regions contain elevated mineral levels, and homes with well water are especially prone to this problem. Understanding that these are mineral deposits not dirt is key to choosing the right removal method, because you need acidic or abrasive solutions that dissolve or lift minerals rather than general-purpose cleaning sprays."
-      },
       {
         title: "Method 1 White vinegar soak",
         body: "White vinegar is the most accessible and effective first line of attack against hard water stains in a toilet. Pour three cups of undiluted white vinegar directly into the toilet bowl, making sure it reaches the stained areas at the waterline. For stains under the rim, soak paper towels in vinegar and press them against the stained areas so the acid stays in contact with the deposits. Let the vinegar sit for at least two hours overnight produces the best results for heavy buildup. The acetic acid in vinegar dissolves calcium and magnesium deposits without damaging porcelain. After soaking, scrub the bowl with a stiff toilet brush, focusing on the waterline ring and under the rim. Flush to rinse. For moderate stains, a single overnight vinegar soak followed by scrubbing removes most buildup completely. This method costs pennies and uses no harsh chemicals, making it safe for septic systems and households with children or pets."
@@ -2002,6 +2032,7 @@ export const posts: Post[] = [
     excerpt:
       "Stainless steel appliances streak for one reason that almost every cleaning attempt gets wrong, and it has nothing to do with which product you buy. Stainless has a directional grain, and wiping across it drags residue into the grooves instead of out of them. Here are nine methods ranked for built-up fingerprints and kitchen grease, and the technique that decides whether any of them work.",
     coverImage: "/uploads/how-to-clean-stainless-steel-appliances-without-streaks.jpg",
+    coverAlt: "A stainless steel refrigerator with a white cloth hanging from the handle, and spray bottles and oil on the counter in front",
     // Photo above the method, same as the other posts carrying real photos.
     sectionOrder: ["supplies", "photos", "steps", "proTips", "faq"],
     photos: [
@@ -2105,6 +2136,7 @@ export const posts: Post[] = [
     excerpt:
       "Black mold in bathroom caulk is a different problem from surface mildew, because the growth has rooted into the porous silicone rather than sitting on top of it. That is why wiping it off works for a week and then it is back. Here is what genuinely clears established caulk mold, what only cosmetically bleaches it, and the step most people skip afterward that lets it return within weeks.",
     coverImage: "/uploads/how-to-remove-mold-from-bathroom-caulk.jpg",
+    coverAlt: "A yellow-gloved hand pressing a cotton strip along bathtub caulk, with a bottle of cleaner on the tub edge",
     beforeAfter: {
       src: "/before-after/bathroom-caulk.jpg",
       alt: "Black mold along the caulk line where tile meets a bathtub, beside the same seam cleaned white",
@@ -2126,11 +2158,11 @@ export const posts: Post[] = [
       "Caulk removal tool",
       "Silicone caulk tube"
     ],
+    background: {
+      title: "Understand why mold grows on bathroom caulk",
+      body: "Mold and mildew thrive in warm, damp environments with limited air circulation making bathroom caulk one of the most vulnerable surfaces in your home. Silicone and latex caulk around showers, tubs, and sinks stays wet for hours after each use, creating ideal growing conditions. The slightly textured surface of caulk gives mold spores a foothold that smooth tiles do not. Once established, the mold sends roots (hyphae) into the caulk material itself, which is why surface scrubbing alone often fails to remove the dark discoloration completely. Black mold on caulk is typically Cladosporium or Stachybotrys both can trigger allergic reactions and respiratory issues with prolonged exposure. Addressing mold promptly and reducing bathroom moisture are equally important for long-term control."
+    },
     steps: [
-      {
-        title: "Understand why mold grows on bathroom caulk",
-        body: "Mold and mildew thrive in warm, damp environments with limited air circulation making bathroom caulk one of the most vulnerable surfaces in your home. Silicone and latex caulk around showers, tubs, and sinks stays wet for hours after each use, creating ideal growing conditions. The slightly textured surface of caulk gives mold spores a foothold that smooth tiles do not. Once established, the mold sends roots (hyphae) into the caulk material itself, which is why surface scrubbing alone often fails to remove the dark discoloration completely. Black mold on caulk is typically Cladosporium or Stachybotrys both can trigger allergic reactions and respiratory issues with prolonged exposure. Addressing mold promptly and reducing bathroom moisture are equally important for long-term control."
-      },
       {
         title: "Method 1 Bleach-soaked cotton strip treatment",
         body: "This is the most effective method for deeply embedded black mold on white caulk. Twist cotton balls or roll paper towels into thin strips and soak them in undiluted household bleach. Press the soaked strips directly onto the moldy caulk lines, ensuring full contact. Leave them in place for two to four hours or overnight for severe mold. The extended contact time allows the bleach to penetrate the caulk surface and kill mold roots beneath the visible discoloration. Remove the strips, scrub lightly with an old toothbrush, and rinse with water. The caulk should appear significantly whiter. This method works because keeping the bleach pressed against vertical caulk lines prevents it from running off before it can work. Always ventilate the bathroom by running the exhaust fan and opening a window during this treatment."
@@ -2205,6 +2237,7 @@ export const posts: Post[] = [
     excerpt:
       "A garbage disposal that smells despite regular rinsing is almost never smelling from the grinding chamber, which is why citrus peels and vinegar never fix it. The odor comes from the underside of the rubber splash guard, a surface most people have never lifted or looked at, where a food film builds up out of reach of the water. Here is how to clean it properly and the routine that keeps it odor-neutral.",
     coverImage: "/uploads/how-to-clean-and-deodorize-garbage-disposal.jpg",
+    coverAlt: "A stainless steel sink with a garbage disposal drain seen from above, with ice cubes, lemons and baking soda around it",
     supplies: [
       "Ice cubes",
       "Rock salt or coarse salt",
@@ -2217,11 +2250,11 @@ export const posts: Post[] = [
       "Rubber gloves",
       "Flashlight"
     ],
+    background: {
+      title: "Understand why your garbage disposal smells",
+      body: "Garbage disposal odor comes from decomposing food particles trapped in areas the blades cannot reach the underside of the splash guard, the grinding chamber walls, and the drain pipe connection. When you run the disposal, food gets pulverized but small particles stick to these internal surfaces. Over time, bacteria break down these particles and produce the sulfur-like rotten smell that wafts up from the drain. Simply running water through the disposal does not flush away particles that are stuck to rubber and metal surfaces. Most people are surprised to learn that the underside of the rubber splash guard is often the single worst odor source it accumulates a slimy layer of food residue that you cannot see without lifting and inspecting it. Understanding these hidden buildup zones is key to eliminating the smell rather than just masking it."
+    },
     steps: [
-      {
-        title: "Understand why your garbage disposal smells",
-        body: "Garbage disposal odor comes from decomposing food particles trapped in areas the blades cannot reach the underside of the splash guard, the grinding chamber walls, and the drain pipe connection. When you run the disposal, food gets pulverized but small particles stick to these internal surfaces. Over time, bacteria break down these particles and produce the sulfur-like rotten smell that wafts up from the drain. Simply running water through the disposal does not flush away particles that are stuck to rubber and metal surfaces. Most people are surprised to learn that the underside of the rubber splash guard is often the single worst odor source it accumulates a slimy layer of food residue that you cannot see without lifting and inspecting it. Understanding these hidden buildup zones is key to eliminating the smell rather than just masking it."
-      },
       {
         title: "Method 1 Ice and rock salt power scrub",
         body: "This is the most effective method for cleaning the grinding chamber and blade surfaces. Pour two cups of ice cubes into the disposal followed by one cup of rock salt or coarse kosher salt. Run the disposal with cold water for 30 seconds. The ice chunks act as temporary abrasives that knock food buildup off the grinding components, walls, and impeller plate while the salt provides additional scrubbing action. The ice shatters rapidly and will not damage the blades or motor. You will hear a loud grinding noise this is normal and means the ice is working. After the ice is fully ground, run cold water for another 15 seconds to flush the loosened debris down the drain. Do this once a week to prevent food buildup from accumulating between deeper cleanings."
@@ -2301,6 +2334,7 @@ export const posts: Post[] = [
     excerpt:
       "After years of treating pet stains the wrong way hot water, scrubbing, cleaning only visible spots I finally understood why the odor always came back. Here's what the UV blacklight revealed and why enzymatic cleaners are the only product that actually solves the problem.",
     coverImage: "/uploads/how-to-remove-pet-stains-and-odors-from-carpet.jpg",
+    coverAlt: "A golden retriever sitting on a light carpet beside a spray bottle, a box of baking soda, a bowl and folded white cloths",
     supplies: [
       "Enzymatic pet stain cleaner",
       "White vinegar",
@@ -2395,6 +2429,7 @@ export const posts: Post[] = [
     excerpt:
       "I inherited a neglected oven when I moved into my apartment layers of carbonized grease that had never been touched. These 12 hacks are what I actually tested, including the one method that outperformed commercial oven cleaner.",
     coverImage: "/uploads/12-oven-cleaning-hacks-baked-on-grease.jpg",
+    coverAlt: "An open oven with a lit interior and, on the counter, a spray bottle, lemons, a scrub pad and yellow gloves",
     supplies: ["Baking soda", "White vinegar", "Dawn dish soap", "Spray bottle", "Microfiber cloths", "Plastic scraper", "Rubber gloves", "Old toothbrush", "Lemon", "Warm water", "Hydrogen peroxide", "Aluminum foil"],
     steps: [
       { title: "Make a baking soda overnight paste for the oven interior", body: "Mix half a cup of baking soda with three tablespoons of water until you get a thick, spreadable paste. Remove the oven racks and set them aside. Spread the paste over every interior surface of the oven bottom, sides, back wall, and ceiling avoiding the heating elements. Pay extra attention to areas with heavy grease buildup or blackened food residue. Close the oven door and leave the paste to work overnight, or for a minimum of 12 hours. The baking soda slowly breaks down carbonized grease and burnt food while you sleep, turning rock-hard residue into a soft, wipe-able layer. In the morning, use a damp microfiber cloth to wipe away the dried paste. You'll see it come off brown and grimy that's the dissolved grease lifting off. For stubborn patches, use a plastic scraper to gently nudge the residue loose. This zero-effort method handles 90 percent of oven cleaning without any scrubbing or harsh fumes." },
@@ -2445,9 +2480,10 @@ export const posts: Post[] = [
     excerpt:
       "After painting four rooms in different shades over three moves, the difference in how fast each wall showed dust was one of the most practical decorating lessons I've learned. Here's what the real-world testing revealed.",
     coverImage: "/uploads/best-paint-colors-to-hide-dust.jpg",
+    coverAlt: "A living room wall painted in sample strips of greige, beige and sage above a wooden coffee table",
     supplies: ["Paint swatches", "Sample pots", "Foam roller", "Painter's tape", "Microfiber cloth", "Natural light"],
+    background: { title: "Understand why some colors show dust more", body: "Dust visibility is driven almost entirely by contrast between the particle color and the wall color behind it. Household dust is a mix of skin cells, fabric fibers, pollen, and fine soil most of it lands in the gray-to-tan range. Bright white walls create maximum contrast with these gray particles, so even a thin film of settled dust looks like a visible shadow. Very dark walls have the opposite problem pale lint, pet hair, and light-colored dust stand out sharply against deep tones. The solution is choosing mid-tone colors that sit close to the natural color of dust itself, reducing contrast so particles blend in rather than stand out. Understanding this principle is the foundation of every color choice that follows." },
     steps: [
-      { title: "Understand why some colors show dust more", body: "Dust visibility is driven almost entirely by contrast between the particle color and the wall color behind it. Household dust is a mix of skin cells, fabric fibers, pollen, and fine soil most of it lands in the gray-to-tan range. Bright white walls create maximum contrast with these gray particles, so even a thin film of settled dust looks like a visible shadow. Very dark walls have the opposite problem pale lint, pet hair, and light-colored dust stand out sharply against deep tones. The solution is choosing mid-tone colors that sit close to the natural color of dust itself, reducing contrast so particles blend in rather than stand out. Understanding this principle is the foundation of every color choice that follows." },
       { title: "Pick warm greige for living areas", body: "Warm greige a balanced blend of beige and gray is consistently one of the best wall colors for hiding everyday dust. It sits right in the middle of the warm-cool spectrum, which means it absorbs the visual impact of both gray dust and tan-toned dirt without creating contrast. In living rooms and family areas where foot traffic stirs up airborne particles daily, greige walls stay looking clean significantly longer between dustings. Pair greige walls with an eggshell or satin finish to make occasional wipe-downs easy without leaving shiny patches. Popular greige shades from major paint brands include Sherwin-Williams Agreeable Gray, Benjamin Moore Revere Pewter, and Behr Silver Drop. Test at least two on your walls because undertones shift dramatically based on the specific natural and artificial light in your space." },
       { title: "Use soft taupe in hallways and entry zones", body: "Hallways and entryways accumulate dust faster than almost any other area in the home because air moves through them constantly, carrying particles from every connected room. Soft taupe is an excellent choice for these high-traffic zones because its warm brown undertone masks the dirt and dust that gets stirred up by foot traffic, door openings, and HVAC airflow. Unlike pure white, which shows fingerprints and scuff marks instantly, taupe hides minor wall contact and dusty handprints remarkably well. In narrow hallways especially, taupe also makes the space feel warmer and more intentional compared to plain beige or white. For best results, choose a taupe with a slight gray lean rather than yellow lean the gray component absorbs dust shadows more effectively. Apply in satin finish for hallways since these walls get brushed against frequently and need to withstand occasional spot cleaning." },
       { title: "Choose muted sage for calm, low-contrast finish", body: "Muted sage green is a surprisingly effective dust-hiding color that also brings a calming, organic feeling to bedrooms, home offices, and reading nooks. The green-gray undertone of true muted sage sits close enough to common dust tones that fine particles essentially disappear against it under normal lighting conditions. Sage works especially well near wooden trim and shelving, where dust tends to settle along horizontal edges and become visible against stark white backgrounds. Because sage has a slight warmth to it, it pairs naturally with wood furniture, linen textiles, and neutral carpeting without clashing. Avoid saturated or bright greens, which can make dust stand out by creating a strong color contrast similar to what dark walls do. Instead, look for sage shades described as dusty, muted, or washed terms that literally describe colors designed to reduce visual impact of surface particles." },
@@ -2507,6 +2543,7 @@ export const posts: Post[] = [
     excerpt:
       "Two homes can be swept exactly the same number of times a week and only one of them looks it. That is usually the floor, not the sweeping. Some colors and finishes hold onto every crumb and footprint in plain sight, and others let a fortnight of ordinary life pass without anyone noticing. If you are choosing a floor, or stuck with one that shows everything, here is what actually drives visible dust, the honest trade-offs, and the sample test that tells you more in a week than any showroom visit.",
     coverImage: "/uploads/best-floor-colors-to-hide-dust-and-dirt.jpg",
+    coverAlt: "A bright room where strips of light oak, gray and beige flooring meet, with a white sofa in the background",
     sectionOrder: ["supplies", "photos", "steps", "proTips", "faq"],
     photos: [
       {
@@ -2520,11 +2557,11 @@ export const posts: Post[] = [
       },
     ],
     supplies: ["Floor swatches", "Sample planks", "Natural light", "Warm lighting", "Painter's tape", "Notebook"],
+    background: {
+      title: "The rule is contrast, not light versus dark",
+      body: "Almost every article on this topic sorts floors into light and dark, and that framing is why so much of the advice contradicts itself. What makes debris visible is contrast against the surface it lands on. Household dust skews pale: fabric fibres from clothes and bedding, hair, pollen, and fine grit tracked in from outside. Pale dust on a very dark floor is high contrast and reads instantly, which is why espresso and near black floors look unkempt within a day. But the grit that comes in on shoes is dark, and on a very pale floor that contrast runs the other way. Neither extreme wins. Whatever sits in the middle of your own debris, in tone, is the floor that shows the least. That is also why the same floor gets opposite reviews from two households. One has a shedding white dog and pale carpet fibres travelling through the house; the other has kids tracking in dark soil from a garden. Same floor, different debris, opposite verdicts."
+    },
     steps: [
-      {
-        title: "The rule is contrast, not light versus dark",
-        body: "Almost every article on this topic sorts floors into light and dark, and that framing is why so much of the advice contradicts itself. What makes debris visible is contrast against the surface it lands on. Household dust skews pale: fabric fibres from clothes and bedding, hair, pollen, and fine grit tracked in from outside. Pale dust on a very dark floor is high contrast and reads instantly, which is why espresso and near black floors look unkempt within a day. But the grit that comes in on shoes is dark, and on a very pale floor that contrast runs the other way. Neither extreme wins. Whatever sits in the middle of your own debris, in tone, is the floor that shows the least. That is also why the same floor gets opposite reviews from two households. One has a shedding white dog and pale carpet fibres travelling through the house; the other has kids tracking in dark soil from a garden. Same floor, different debris, opposite verdicts."
-      },
       {
         title: "Start by naming what actually lands on your floor",
         body: "Before looking at a single sample, spend a moment on your own household. Get down and look at what is on the floor now, or check the canister of your vacuum, which is the most honest inventory you will find. You are looking for the dominant colour of the mess. Pale gray fluff and hair suggests fabric and skin, which is the standard indoor mix. Sandy or reddish grit means soil coming in on feet, and the colour will match the ground outside your door. Black specks near an entrance are usually asphalt and road grime. White or cream hair means a pet whose shedding will define your floor choice more than any design consideration. Households with a dark-coated pet have the opposite problem, and a pale floor becomes a full time job. This inventory is the single most useful five minutes in the whole decision, and almost nobody does it before buying a floor."
@@ -2624,9 +2661,10 @@ export const posts: Post[] = [
     excerpt:
       "After repainting our kitchen cabinets twice in three years first a choice that showed every fingerprint within hours, then a shade that didn't the daily maintenance difference between those two decisions was obvious. Here's what the real test revealed.",
     coverImage: "/uploads/best-cabinet-colors-to-hide-fingerprints-and-dust.jpg",
+    coverAlt: "A kitchen with shaker-style cabinets in a soft greige color and a white countertop",
     supplies: ["Cabinet color chips", "Sample door cards", "Satin finish sample", "Matte finish sample", "Microfiber cloth", "Day/night lighting"],
+    background: { title: "Understand cabinet smudge contrast", body: "Kitchen cabinets get touched dozens of times every day opening, closing, reaching for handles, brushing past while cooking which means fingerprint oils, cooking grease, and airborne dust accumulate on their surfaces faster than almost any other painted area in the home. Fingerprint and smudge visibility is driven by contrast between the transparent oil film left by your fingers and the color of the cabinet surface beneath it. On flat bright white cabinets, finger oils create subtle dark smudge marks that stand out in angled light. On deep black or navy cabinets, the same oils create visible lighter patches. Mid-tone muted colors in the warm neutral range are the most forgiving because they minimize the contrast between clean surface and touched surface, making daily finger contact essentially invisible under normal kitchen lighting. This principle matters most on lower cabinets and drawers at hip and hand height where contact is constant and unavoidable." },
     steps: [
-      { title: "Understand cabinet smudge contrast", body: "Kitchen cabinets get touched dozens of times every day opening, closing, reaching for handles, brushing past while cooking which means fingerprint oils, cooking grease, and airborne dust accumulate on their surfaces faster than almost any other painted area in the home. Fingerprint and smudge visibility is driven by contrast between the transparent oil film left by your fingers and the color of the cabinet surface beneath it. On flat bright white cabinets, finger oils create subtle dark smudge marks that stand out in angled light. On deep black or navy cabinets, the same oils create visible lighter patches. Mid-tone muted colors in the warm neutral range are the most forgiving because they minimize the contrast between clean surface and touched surface, making daily finger contact essentially invisible under normal kitchen lighting. This principle matters most on lower cabinets and drawers at hip and hand height where contact is constant and unavoidable." },
       { title: "Choose soft greige for all-purpose kitchens", body: "Soft greige is one of the most versatile and practical cabinet colors for families and busy cooks because it handles every type of daily kitchen wear fingerprints, cooking splatter, dust film, and minor scuffs without showing obvious marks. The balanced blend of gray and beige undertones makes greige cabinets work with practically any countertop material, from white quartz to butcher block to dark granite, which means you are unlikely to regret the choice if you change countertops or hardware later. In kitchens with mixed lighting overhead cans, under-cabinet LEDs, and natural window light greige stays visually consistent without shifting warm or cool the way pure gray or pure beige can. When choosing a specific greige shade, lean slightly warmer rather than cooler for kitchen cabinets since warm tones hide the yellowish tint of cooking oil residue better than cool tones do. Popular greige shades for cabinets include Sherwin-Williams Agreeable Gray and Benjamin Moore Revere Pewter both have warm enough undertones to absorb daily kitchen grime without looking dingy over time." },
       { title: "Use muted olive or sage in high-touch zones", body: "Muted olive and sage greens have become increasingly popular for kitchen cabinets, and beyond aesthetics, they offer excellent practical performance for hiding daily smudges. The subtle gray-green undertone of these colors breaks up the visual pattern of fingerprints in a way that pure neutrals sometimes cannot oils and smudges essentially disappear into the color's complexity rather than standing out as a contrast mark. Lower cabinets and pantry doors benefit the most from these colors because they sit at hand and hip height where contact is most frequent, especially from children. Muted olive works particularly well in kitchens with warm wood flooring and brass or matte gold hardware. Sage pairs beautifully with chrome, brushed nickel, and marble countertops. In both cases, choose shades described as dusty, muted, or desaturated avoid vivid or saturated greens that would create contrast with smudges rather than absorbing them." },
       { title: "Try mushroom taupe for family kitchens", body: "Mushroom taupe is a warm brown-gray that ranks among the most forgiving cabinet colors for households with children, heavy cooking schedules, or both. Its depth falls right in the mid-tone range where everyday fingerprints, smudges from sticky hands, and light cooking splatter become nearly invisible under normal lighting conditions. Unlike cooler grays that can show greasy handprints as shiny patches, mushroom taupe absorbs these marks into its warm undertone without creating noticeable contrast. This color also ages gracefully it does not yellow over time the way light creams and whites can, and it does not show the fading or chalking that dark colors develop with sun exposure. Mushroom taupe pairs naturally with both warm and cool accent colors, making it easy to update kitchen decor without repainting cabinets. For best results, pair mushroom taupe cabinets with satin or eggshell finish and oil-rubbed bronze or matte black hardware for a timeless, maintenance-friendly kitchen." },
@@ -2663,6 +2701,7 @@ export const posts: Post[] = [
     tags: ["diy", "eco-friendly", "budget", "quick wins"],
     excerpt: "Homemade cleaning sprays range from genuinely better than the commercial equivalent to actively counterproductive, and the difference comes down to chemistry rather than effort. Here are the recipes worth making from pantry staples, the exact ratios, which ones out-perform the bottle they replace, and the popular formula that cancels itself out in the mixing bowl.",
     coverImage: "/uploads/diy-all-natural-cleaning-sprays.jpg",
+    coverAlt: "Three amber, green and clear spray bottles on a marble counter with lemons and sprigs of lavender",
     printable: {
       id: "diy-all-natural-cleaning-sprays",
       title: "Free Printable: DIY Cleaning Spray Recipe Cards",
@@ -2767,6 +2806,7 @@ export const posts: Post[] = [
     tags: ["diy", "bathroom", "eco-friendly", "deep clean"],
     excerpt: "A bathroom can be cleaned entirely with homemade recipes, but only if you match each one to the right problem, because bathroom grime is three different things: mineral scale, soap scum, and mildew. Each needs different chemistry, which is why one all purpose spray disappoints everywhere. Here are eight recipes with exact ratios, where each one shines, and which jobs still deserve a commercial product.",
     coverImage: "/uploads/diy-bathroom-cleaning-recipes.jpg",
+    coverAlt: "A mason jar, a spray bottle, a bowl of baking soda, a lemon and a blue cloth on a white bathroom counter",
     beforeAfter: {
       src: "/before-after/bathroom-sink.jpg",
       alt: "A rust-stained bathroom basin and toilet beside the same fixtures cleaned white",
@@ -2862,6 +2902,7 @@ export const posts: Post[] = [
     excerpt:
       "A mattress absorbs roughly a third of your life, and almost none of it can be washed. The two things that decide whether a deep clean works are counterintuitive: baking soda needs hours rather than the 20 minutes most guides suggest, and the biggest risk to the mattress is the cleaning itself, because liquid that soaks into foam takes days to leave and brings mold with it. Here is the full method, what changes if your mattress is memory foam, which stains come out and which never will, and the point at which a mattress is past cleaning and you are wasting a Saturday on it.",
     coverImage: "/uploads/how-to-deep-clean-your-mattress.jpg",
+    coverAlt: "A bare mattress in a bright bedroom with a box of baking soda, a spray bottle and folded sheets on top",
     supplies: [
       "Vacuum with an upholstery attachment and a crevice tool",
       "Baking soda, one to two full boxes",
@@ -2974,6 +3015,7 @@ export const posts: Post[] = [
     excerpt:
       "After my first house's hardwood floors dulled within a year of installation entirely from my cleaning routine, not foot traffic I finally figured out what I was doing wrong. These 9 rules explain exactly what damages hardwood floors and how to clean them properly so they stay beautiful for decades.",
     coverImage: "/uploads/how-to-clean-hardwood-floors.jpg",
+    coverAlt: "A spin mop standing on a sunlit hardwood floor by a sliding glass door",
     supplies: [
       "Microfiber dry mop or dust mop",
       "Vacuum with hard floor setting (beater bar disabled)",
@@ -3074,6 +3116,7 @@ export const posts: Post[] = [
     excerpt:
       "I ruined three good white shirts trying the wrong treatments before I understood what yellow armpit stains actually are and why they come back after washing. Here are 5 tested methods ranked by effectiveness, including the overnight trick that saved shirts I thought were permanently destroyed.",
     coverImage: "/uploads/how-to-remove-yellow-armpit-stains-from-shirts.jpg",
+    coverAlt: "A white shirt laid on a counter with a box of baking soda, a bottle of peroxide and a scrub brush",
     supplies: [
       "Baking soda",
       "3% hydrogen peroxide",
@@ -3161,6 +3204,7 @@ export const posts: Post[] = [
     tags: ["deep clean", "bathroom", "laundry", "odor control"],
     excerpt: "Borax gets treated as a product your grandmother used that has since been replaced by something better, which undersells what it actually does. It is an alkaline mineral salt that softens water, boosts detergent, and works as a mild abrasive, and that combination makes it genuinely excellent on toilet rings and baked-on oven door glass. It is also useless for a couple of jobs people swear by it for. Here are ten methods worth using, the exact amounts and dwell times, and the one surface it will pit.",
     coverImage: "/uploads/10-borax-cleaning-hacks-that-actually-work.jpg",
+    coverAlt: "A box of 20 Mule Team Borax on a counter beside a bowl of paste and a wooden scrub brush",
     supplies: ["Borax (20 Mule Team, from the laundry aisle)", "Warm to hot water", "Empty spray bottle", "Rubber gloves", "Old toothbrush or small detail brush", "Non scratch scrub pad", "Microfiber cloths", "A bucket", "Plastic cling film (for extended soaks)", "Fresh lemon or bottled lemon juice", "A little dish soap"],
     steps: [
       { title: "Mix an all purpose borax spray for daily surfaces", body: "This is the one I make first because it feeds half the other hacks. Dissolve two tablespoons of borax in two cups of hot water straight from the kettle, then screw the lid on and shake until you cannot feel any grit at the bottom. Once it is fully clear, top it up with a cup of warm water so the bottle is not scalding to hold. That gives you a mild alkaline spray, around pH 9, that cuts soap scum, greasy fingerprints, and the sticky film that builds up on bin lids and light switches. The first batch I made, I got impatient and sprayed it while the powder was still half dissolved. Undissolved crystals settle in the nozzle and can leave a faint scratch haze on glossy tile, so let it dissolve completely. I use it on ceramic tile, sealed countertops, toilet exteriors, and the inside of the kitchen bin. Expect a light, almost soapy residue rather than a squeaky finish, so buff it off with a dry microfiber cloth after wiping. It has essentially no smell, which I came to prefer over fragranced sprays. The solution keeps its punch for roughly two weeks at room temperature before the borax starts dropping out of suspension. When you see a chalky layer resettling at the bottom that will not shake back in, tip it out and mix fresh. Add three or four drops of lemon oil if you want a scent, but it does not change how well it works." },
@@ -3209,9 +3253,10 @@ export const posts: Post[] = [
     excerpt:
       "Yellowed pillows are the laundry problem most people give up on and just hide under an extra pillowcase. Detergent alone will not touch it, because the yellowing is oxidized sweat and body oil bonded into the fill rather than surface dirt. Here is the three part formula that does clear it, why single ingredient approaches fall short, and how to dry pillows so they do not end up lumpy.",
     coverImage: "/uploads/how-to-whiten-yellow-pillows-washing-machine.jpg",
+    coverAlt: "Two white pillows stacked on a bed with a scoop of powder on the sheet beside them",
     supplies: ["Laundry detergent", "OxiClean or oxygen powder", "Borax", "White vinegar", "Washing machine", "Wool dryer balls (optional)", "Tennis balls (optional)"],
+    background: { title: "Why your pillows are yellow and why detergent alone won't fix it", body: "I used to assume yellow pillows just meant they needed a wash. They don't at least not a standard one. The yellowing is caused almost entirely by two things: sweat and body oils transferring through pillowcases, and the natural oxidation of the pillow fill material over time. Sweat contains proteins and salts that bind to synthetic fibres and cotton fill, and body oils from hair and skin gradually saturate the outer layer of the fill. The resulting yellow-brown staining is not dirt in the conventional sense it does not respond to surfactant cleaners the way visible grime does. You need an oxidizing agent, elevated wash temperature, and a water softener to break the protein-oil complex apart and lift it out of the fill. This is why standard detergent alone rarely whitens a yellow pillow: it is chemically the wrong tool for the job. Understanding this guides every step below. Pillowcases extend pillow life significantly using a pillow protector under the pillowcase doubles the barrier and is the single most effective prevention strategy, cutting the time between whitening washes from months to years." },
     steps: [
-      { title: "Why your pillows are yellow and why detergent alone won't fix it", body: "I used to assume yellow pillows just meant they needed a wash. They don't at least not a standard one. The yellowing is caused almost entirely by two things: sweat and body oils transferring through pillowcases, and the natural oxidation of the pillow fill material over time. Sweat contains proteins and salts that bind to synthetic fibres and cotton fill, and body oils from hair and skin gradually saturate the outer layer of the fill. The resulting yellow-brown staining is not dirt in the conventional sense it does not respond to surfactant cleaners the way visible grime does. You need an oxidizing agent, elevated wash temperature, and a water softener to break the protein-oil complex apart and lift it out of the fill. This is why standard detergent alone rarely whitens a yellow pillow: it is chemically the wrong tool for the job. Understanding this guides every step below. Pillowcases extend pillow life significantly using a pillow protector under the pillowcase doubles the barrier and is the single most effective prevention strategy, cutting the time between whitening washes from months to years." },
       { title: "Check the care label before washing", body: "Most polyester fiberfill and cotton fill pillows are fully machine washable. Foam pillows and latex pillows are not machine washing degrades and tears foam fill, and both should be spot-cleaned only. Memory foam pillows in particular will break apart in a washing machine cycle and are permanently damaged. Down and feather pillows are machine washable on a gentle cycle only and require a much longer dry cycle to prevent mildew forming inside clumped fill. Look for the care label stitched into the side seam it will specify wash temperature limits and whether machine washing is permitted. If the label has worn off, a firm squeeze-and-release test tells you whether the fill is foam (which does not spring back evenly) or fibre/down (which does). Only proceed with the machine wash method on fibre or down pillows. Clean two pillows at a time in a front-loading machine for a balanced load single pillows cause the drum to vibrate badly." },
       { title: "Build the best washing formula", body: "The formula that works is three components rather than one: one full scoop of OxiClean (or equivalent oxygen-based powder), half a cup of borax, and your normal measured dose of laundry detergent. Add all three to the drum before loading the pillows not the detergent drawer, which causes them to dispense at different stages. The OxiClean is the primary whitening agent: it releases hydrogen peroxide when dissolved in warm water, which oxidizes and breaks apart the protein and sweat compounds that cause yellowing. The borax softens the water so both the OxiClean and detergent work at maximum effectiveness. The detergent handles the surface body oil and general grime. This three-component system attacks yellowing through oxidation, softening, and surfaction simultaneously which is why single-ingredient approaches fall noticeably short." },
       { title: "Set the right wash cycle and temperature", body: "Wash on the hottest cycle the care label permits typically 60°C (140°F) for polyester fill and 40°C (104°F) for down. Heat activates OxiClean's oxidizing reaction: the peroxide release rate roughly doubles for every 10-degree increase in temperature, so the difference between a 30°C and a 60°C wash for yellowing is dramatic. Select a longer cycle with an extra rinse the extra rinse time ensures the oxygen powder fully activates before the rinse phase and removes all product residue. If your machine has a pre-soak option, use it for a 30-minute pre-soak before the main wash begins. Pre-soaking at temperature before agitation is especially effective on old-stained pillows that have been washed repeatedly with standard detergent and never whitened. Going into the pre-soak already at temperature rather than rising to temperature during it is noticeably more effective." },
@@ -3249,6 +3294,7 @@ export const posts: Post[] = [
     excerpt:
       "I burned something onto my glass stovetop badly enough that I genuinely considered just leaving it there forever. After going through every method I could find, one of them worked so well I actually texted my sister about it. Here's what removed the worst baked-on black carbon without a single scratch, why most advice about this gets it wrong, and the one tool almost nobody uses that makes the biggest difference.",
     coverImage: "/uploads/how-to-clean-a-glass-stovetop-without-scratching.jpg",
+    coverAlt: "A black glass cooktop with a bowl of baking soda, a razor scraper and blue microfiber cloths on it",
     // Photo above the method, same as the other posts carrying real photos.
     sectionOrder: ["supplies", "photos", "steps", "proTips", "faq"],
     photos: [
@@ -3261,8 +3307,8 @@ export const posts: Post[] = [
       },
     ],
     supplies: ["Baking soda", "White vinegar", "Dish soap", "Razor blade scraper (single edge)", "Microfiber cloths", "Spray bottle", "Warm water"],
+    background: { title: "Why I kept scratching mine and what I was doing wrong", body: "I scratched my first glass stovetop with a scouring pad the first week I owned it. The second one I scratched with a rough sponge. By the third stovetop I finally understood the problem. Glass-ceramic (sold under brand names like Ceran, Schott, and Vitroceramic) is made from a tempered composite that looks smooth but is microscopically porous. The scratches people blame on cleaning products are almost always caused by abrasive tools steel wool, rough sponge backs, and even grains of baking soda dragged dry across the surface without lubrication. The glass itself is hard enough to resist most cleaning chemicals, but softer than most particles dragged across it under pressure. Understanding this changes everything about technique: the goal is always to lift residue off the surface using chemistry and moisture, never to scrape it off using friction. Every method in this guide applies cleaner, waits for it to work, and wipes gently rather than scrubbing. The one exception is a single-edge razor blade scraper held at the correct angle, which is the only mechanical tool safe for glass stovetop use and the correct solution for genuinely baked-on carbon residue." },
     steps: [
-      { title: "Why I kept scratching mine and what I was doing wrong", body: "I scratched my first glass stovetop with a scouring pad the first week I owned it. The second one I scratched with a rough sponge. By the third stovetop I finally understood the problem. Glass-ceramic (sold under brand names like Ceran, Schott, and Vitroceramic) is made from a tempered composite that looks smooth but is microscopically porous. The scratches people blame on cleaning products are almost always caused by abrasive tools steel wool, rough sponge backs, and even grains of baking soda dragged dry across the surface without lubrication. The glass itself is hard enough to resist most cleaning chemicals, but softer than most particles dragged across it under pressure. Understanding this changes everything about technique: the goal is always to lift residue off the surface using chemistry and moisture, never to scrape it off using friction. Every method in this guide applies cleaner, waits for it to work, and wipes gently rather than scrubbing. The one exception is a single-edge razor blade scraper held at the correct angle, which is the only mechanical tool safe for glass stovetop use and the correct solution for genuinely baked-on carbon residue." },
       { title: "The daily wipe that prevents buildup from ever forming", body: "After every use, once the stovetop has cooled enough to touch safely, spray it lightly with a 50/50 vinegar and water solution and wipe with a dry microfiber cloth. This 30-second routine removes fresh food splatter, grease mist, and sugar spills before they bond to the glass surface under heat. Sugar spills are the most urgent sugar caramelizes onto glass-ceramic at high temperature and becomes progressively harder to remove the longer it sits. A warm (not hot) splash of water on a fresh sugar spill before wiping prevents the caramel bond from fully forming. Boiling water spills and starchy pasta water are the second most destructive common spill once dried and reheated, they etch a cloudy mineral film onto the surface that requires the baking soda method below to remove. Catching both while they are still fresh requires under a minute and prevents 90% of the difficult cleaning situations that people find their stovetop in." },
       { title: "The baking soda paste method for everyday grease and light residue", body: "Make a thick paste by mixing three tablespoons of baking soda with just enough dish soap and warm water to form a spreadable consistency about one teaspoon of dish soap and two teaspoons of water. Spread this paste over the surface of the stovetop using a damp cloth, covering all stained areas generously. Lay a hot damp towel over the entire surface wet it under the hottest tap water and wring it almost dry and leave it for 15 minutes. The steam from the warm towel softens the baked-on food while the baking soda gently lifts grease without abrasion. A steam cleaner with a nozzle does that softening without the towel, and because nothing abrasive touches the glass it is one of the safest tools for a cooktop. {{box:dupray-neat|Top Pick}} After 15 minutes, use a clean damp microfiber cloth to wipe the paste away in smooth sweeping motions without scrubbing. The residue should release cleanly. Rinse the cloth frequently so you are always wiping with a clean surface rather than dragging loosened grime across the glass. Finish by spraying with vinegar and buffing to a streak-free shine with a dry cloth." },
       { title: "How to use a razor blade scraper safely for baked-on carbon", body: "For the burned-black residue that survived the baking soda method typically from boiled-over food that cooked directly onto the heating element a single-edge razor blade scraper is the correct tool. The critical technique: hold the blade at a 30 to 45 degree angle to the glass surface, never perpendicular. Perpendicular scraping gouges the glass. A low angle lets the blade slide under the residue like a spatula, lifting it rather than digging. Always wet the surface with soapy water before scraping never use the blade on a dry surface, as dry micro-particles between blade and glass cause the scratches that other guides warn about. Apply light forward pressure with slow, short strokes. The residue should flake off cleanly. Wipe debris away from the blade path with a wet cloth between strokes. Replace the blade when it no longer feels smooth a slightly dulled edge drags and requires more pressure, increasing scratch risk." },
@@ -3299,12 +3345,13 @@ export const posts: Post[] = [
     excerpt:
       "If you have ever opened a garbage can and found maggots crawling inside, you know how unsettling it is. I dealt with a severe case during a Florida summer and tested every removal method I could find. Here is what actually eliminated them overnight and the simple weekly habit that has kept them from coming back.",
     coverImage: "/uploads/how-to-get-rid-of-maggots-in-trash-can.jpg",
+    coverAlt: "An open green outdoor trash bin on a driveway with a garden hose and a bottle of cleaner beside it",
     supplies: ["Boiling water", "White vinegar", "Dish soap (Dawn)", "Baking soda", "Diatomaceous earth (food grade)", "Bleach", "Trash bags (heavy-duty)", "Essential oils (peppermint or eucalyptus)", "Spray bottle", "Rubber gloves"],
+    background: {
+      title: "Why maggots appear in your trash can in the first place",
+      body: "Maggots in a garbage can are not random. They appear because flies found a way in, laid eggs on food waste, and those eggs hatched within 24 hours in warm conditions. The common housefly and the blowfly are the usual culprits, and they are attracted to the smell of rotting meat, dairy, and fruit. A single fly can lay up to 500 eggs in one session, which is why you can go from a clean trash bin to a full infestation seemingly overnight. The warmer the environment, the faster this happens, which is why maggots in trash bins are especially common in southern states during summer, in garages, and near outdoor garbage cans that sit in direct sunlight. Understanding this cycle is actually the most important step because once you know that flies are the root cause, every prevention method becomes obvious. Maggots do not appear from nowhere. They are always the result of a fly gaining access to food waste with enough warmth and moisture to support egg development."
+    },
     steps: [
-      {
-        title: "Why maggots appear in your trash can in the first place",
-        body: "Maggots in a garbage can are not random. They appear because flies found a way in, laid eggs on food waste, and those eggs hatched within 24 hours in warm conditions. The common housefly and the blowfly are the usual culprits, and they are attracted to the smell of rotting meat, dairy, and fruit. A single fly can lay up to 500 eggs in one session, which is why you can go from a clean trash bin to a full infestation seemingly overnight. The warmer the environment, the faster this happens, which is why maggots in trash bins are especially common in southern states during summer, in garages, and near outdoor garbage cans that sit in direct sunlight. Understanding this cycle is actually the most important step because once you know that flies are the root cause, every prevention method becomes obvious. Maggots do not appear from nowhere. They are always the result of a fly gaining access to food waste with enough warmth and moisture to support egg development."
-      },
       {
         title: "Boiling water is the fastest way to kill maggots on contact",
         body: "If you open your garbage can and see maggots crawling inside, the fastest and most effective first step is a full kettle of boiling water poured directly over them. Boiling water kills maggots on contact, and you do not need any special products or chemicals for this. A steam cleaner does the same job on the bin walls and the lid hinge without carrying a kettle outside, and the heat reaches the eggs tucked under the rim. {{box:dupray-neat|Top Pick}} Boil a large pot or kettle of water, take the trash can outside if it is an indoor bin, remove the trash bag, and pour the boiling water slowly and thoroughly across every interior surface. Make sure you cover the bottom and the sides where maggots tend to hide in the crevices. If you are dealing with maggots in a large outdoor garbage can, you may need two or three kettles of boiling water to cover the entire interior. After pouring, let the hot water sit in the can for about 30 minutes. Then tip the can to drain the water onto gravel or a paved surface away from garden plants. This single step eliminates nearly every visible maggot. For severe infestations where maggots have worked their way into cracks around the hinge or lid, pour a second round of boiling water after draining the first."
@@ -3377,12 +3424,13 @@ export const posts: Post[] = [
     excerpt:
       "My dishwasher smelled like a wet dog and left a white film on every glass. After testing every method I could find over a single weekend, one approach eliminated the odor completely and two others turned out to be myths that wasted my time. Here is the full breakdown of what actually restored mine to factory-clean performance.",
     coverImage: "/uploads/how-to-clean-a-dishwasher.jpg",
+    coverAlt: "An open dishwasher with its racks pulled out, and a container of cleaner and a blue cloth on the counter above",
     supplies: ["White vinegar", "Baking soda", "Dish soap (Dawn)", "Old toothbrush", "Microfiber cloth", "Toothpick or wooden skewer", "Stainless steel cleaner (optional)", "Rubber gloves"],
+    background: {
+      title: "Why your dishwasher needs cleaning in the first place",
+      body: "It seems counterintuitive that a machine designed to clean things needs to be cleaned itself, but the reality is that food particles, grease, soap scum, and mineral deposits accumulate inside your dishwasher every single cycle. The warm, moist environment between uses creates a perfect breeding ground for bacteria and mold, which is exactly what produces that musty, wet-dog smell when you open the door. Over time, this buildup clogs the spray arms, reduces water pressure, and leaves a white film or gritty residue on your dishes and glasses. If your dishwasher has been running for months without a deep clean, it is essentially recirculating dirty water over your plates. The filter at the bottom traps food debris to prevent it from recirculating, but if that filter is never cleaned, it becomes a compressed mass of decomposing food that smells terrible and reduces drainage performance. Most dishwasher manufacturers recommend cleaning the filter every two to four weeks, but a survey of everyone I know suggests that almost nobody does this until the smell becomes impossible to ignore."
+    },
     steps: [
-      {
-        title: "Why your dishwasher needs cleaning in the first place",
-        body: "It seems counterintuitive that a machine designed to clean things needs to be cleaned itself, but the reality is that food particles, grease, soap scum, and mineral deposits accumulate inside your dishwasher every single cycle. The warm, moist environment between uses creates a perfect breeding ground for bacteria and mold, which is exactly what produces that musty, wet-dog smell when you open the door. Over time, this buildup clogs the spray arms, reduces water pressure, and leaves a white film or gritty residue on your dishes and glasses. If your dishwasher has been running for months without a deep clean, it is essentially recirculating dirty water over your plates. The filter at the bottom traps food debris to prevent it from recirculating, but if that filter is never cleaned, it becomes a compressed mass of decomposing food that smells terrible and reduces drainage performance. Most dishwasher manufacturers recommend cleaning the filter every two to four weeks, but a survey of everyone I know suggests that almost nobody does this until the smell becomes impossible to ignore."
-      },
       {
         title: "Start by cleaning the filter because everything else depends on it",
         body: "The dishwasher filter is the single most neglected component and the number one cause of bad smells and poor cleaning performance. On most modern dishwashers, the filter is a cylindrical mesh piece located at the bottom center of the tub, usually underneath the lower spray arm. Twist it counterclockwise and lift it out. If you have never cleaned it before, prepare yourself because it will likely be coated in a gray, slimy layer of decomposed food particles and grease. Rinse it under hot running water and use an old toothbrush to scrub every crevice of the mesh. For filters with heavy buildup, soak in a bowl of warm water with a tablespoon of dish soap for ten minutes before scrubbing. Hold it up to the light after cleaning and make sure you can see through every section of the mesh. Any blocked section means reduced water flow and food particles recirculating onto your dishes. While the filter is out, check the filter housing at the bottom of the tub. Food debris, broken glass, seeds, and small bones often collect in this well. Use a paper towel to wipe it completely clean. This single step often eliminates the dishwasher smell entirely because the trapped food in the filter is usually the primary odor source."
@@ -3454,12 +3502,13 @@ export const posts: Post[] = [
     excerpt:
       "An air fryer that smokes every time you use it is telling you where the grease is, and it is almost never the part you have been wiping. Polymerized grease on the heating element above the basket is what burns off as smoke, and a quick wipe of the basket never reaches it. Here is the deep clean that fixes it, method by method, and the routine that keeps it from coming back.",
     coverImage: "/uploads/how-to-clean-an-air-fryer.jpg",
+    coverAlt: "A black air fryer with its basket removed on a kitchen counter, next to a bowl of baking soda and a blue sponge",
     supplies: ["Dish soap (Dawn)", "Baking soda", "White vinegar", "Non-abrasive sponge", "Old toothbrush", "Microfiber cloth", "Wooden skewer or toothpick", "Warm water"],
+    background: {
+      title: "Why your air fryer gets so dirty so fast",
+      body: "An air fryer works by circulating extremely hot air around food at high speed, which is what gives you that crispy texture without submerging things in oil. But that rapid air circulation also blows grease, food particles, and oil vapor onto every interior surface including the heating element above the food, the fan behind it, the walls of the cooking chamber, and the underside of the lid. Because the cooking temperatures range from 350 to 400 degrees, that grease bakes onto these surfaces and hardens into a carbonized layer that becomes progressively more difficult to remove the longer you wait. This is exactly why your air fryer starts smoking during cooking even when you are using it correctly. The smoke is not coming from your food. It is coming from old grease burning off the heating element and interior walls. And the smell that lingers between uses is trapped grease and food residue that has been repeatedly heated and cooled until it turns rancid. The good news is that cleaning an air fryer is genuinely straightforward once you know which parts to focus on, and a proper cleaning routine takes less than ten minutes."
+    },
     steps: [
-      {
-        title: "Why your air fryer gets so dirty so fast",
-        body: "An air fryer works by circulating extremely hot air around food at high speed, which is what gives you that crispy texture without submerging things in oil. But that rapid air circulation also blows grease, food particles, and oil vapor onto every interior surface including the heating element above the food, the fan behind it, the walls of the cooking chamber, and the underside of the lid. Because the cooking temperatures range from 350 to 400 degrees, that grease bakes onto these surfaces and hardens into a carbonized layer that becomes progressively more difficult to remove the longer you wait. This is exactly why your air fryer starts smoking during cooking even when you are using it correctly. The smoke is not coming from your food. It is coming from old grease burning off the heating element and interior walls. And the smell that lingers between uses is trapped grease and food residue that has been repeatedly heated and cooled until it turns rancid. The good news is that cleaning an air fryer is genuinely straightforward once you know which parts to focus on, and a proper cleaning routine takes less than ten minutes."
-      },
       {
         title: "Always let the air fryer cool before cleaning",
         body: "This sounds obvious but it is the first mistake most people make. After cooking, the basket, tray, and interior walls are extremely hot and the temptation to quickly rinse the basket while things are still warm leads to burns and warped components. Let the air fryer cool for at least 30 minutes after use before touching any part of it. Unplug it from the wall during this time. The basket and drawer can be removed to cool on a heat-safe surface, which speeds up the process. Never submerge the main unit in water or run it under the tap. The base contains the motor, heating element, and electrical components and contact with water will damage it permanently. Only the removable basket, tray, and drip pan are safe to wash with water."
@@ -3531,12 +3580,13 @@ export const posts: Post[] = [
     excerpt:
       "Cigarette smell is one of the most stubborn odors fabric can absorb, and most single-step approaches fall short because smoke residue is both particulate and oily. Here is the sequence that actually clears it, why the products most people reach for first make the least difference, and the one mistake that makes the smell nearly permanent.",
     coverImage: "/uploads/how-to-get-cigarette-smell-out-of-clothes.jpg",
+    coverAlt: "A front-loading washing machine with its door open, and a white shirt, a box of baking soda and a bottle of vinegar on the counter",
     supplies: ["Baking soda", "White vinegar", "Enzyme laundry detergent", "OxiClean", "Activated charcoal packets", "Laundry mesh bag", "Garment steamer or steam iron", "Outdoor drying rack"],
+    background: {
+      title: "Why cigarette smell clings to fabric so stubbornly",
+      body: "Cigarette smoke contains hundreds of volatile organic compounds, including nicotine, tar, and polycyclic aromatic hydrocarbons, all of which are incredibly small molecules that penetrate deep into fabric fibers rather than sitting on the surface. Regular laundry detergent is formulated to lift water-soluble dirt and body oils, but cigarette compounds are only partially water-soluble and bond chemically with both natural and synthetic fibers. This is why running a smoke-affected shirt through a standard wash cycle often results in a shirt that smells acceptable when wet but returns to its smoky state once dry and warmed by body heat. The heat reactivates the compounds trapped deep in the fiber, releasing them back into the air you breathe. Understanding this bonding process explains why effective smoke odor removal requires multiple agents working in sequence rather than a single wash. You need an alkaline neutralizer to break the chemical bond, an enzyme agent to digest the organic residue, and thorough rinsing to carry everything out of the fabric before drying locks whatever remains back in permanently."
+    },
     steps: [
-      {
-        title: "Why cigarette smell clings to fabric so stubbornly",
-        body: "Cigarette smoke contains hundreds of volatile organic compounds, including nicotine, tar, and polycyclic aromatic hydrocarbons, all of which are incredibly small molecules that penetrate deep into fabric fibers rather than sitting on the surface. Regular laundry detergent is formulated to lift water-soluble dirt and body oils, but cigarette compounds are only partially water-soluble and bond chemically with both natural and synthetic fibers. This is why running a smoke-affected shirt through a standard wash cycle often results in a shirt that smells acceptable when wet but returns to its smoky state once dry and warmed by body heat. The heat reactivates the compounds trapped deep in the fiber, releasing them back into the air you breathe. Understanding this bonding process explains why effective smoke odor removal requires multiple agents working in sequence rather than a single wash. You need an alkaline neutralizer to break the chemical bond, an enzyme agent to digest the organic residue, and thorough rinsing to carry everything out of the fabric before drying locks whatever remains back in permanently."
-      },
       {
         title: "Air the garment outdoors before washing",
         body: "Before applying any cleaning agent, hang the affected garment outside in fresh air and indirect sunlight for at least two hours. This step alone removes a surprising amount of the surface-level smoke compounds through a combination of UV light and natural airflow. Sunlight breaks down several of the lighter volatile compounds in cigarette smoke through a photochemical reaction, and the airflow carries them away from the fabric rather than letting them settle back in. Shake the garment gently while it hangs to dislodge any particulate matter, which is a small but real component of how smoke attaches to fabric. Direct sunlight is especially effective on white and light-colored fabrics, but UV rays can cause fading in darker garments, so keep dark clothing in shade with good airflow for the same duration. This pre-treatment reduces the total load of smoke compounds that your washing machine and detergent need to handle, making the subsequent wash significantly more effective. Do not skip this step and go straight to washing, because the washing machine will redistribute any loose smoke particles through the water before the detergent has a chance to neutralize them."
@@ -3645,6 +3695,7 @@ export const posts: Post[] = [
     excerpt:
       "Before you reach for the vinegar, check your kettle's manual, because a number of manufacturers specifically advise against it. Acetic acid attacks the rubber seals and any exposed aluminum, and in a plastic kettle the smell can linger through five rinses. Citric acid dissolves the same calcium carbonate without either problem, which is why it is what most manuals recommend. Limescale is a chemical deposit rather than dirt, so the whole job is choosing the right acid and giving it time. Here is each method with exact quantities, how long to actually leave it, and the part of the kettle that re-deposits scale into the water the day after you clean it.",
     coverImage: "/uploads/how-to-remove-limescale-from-a-kettle.jpg",
+    coverAlt: "A stainless steel electric kettle with its lid open beside a halved lemon and two glasses of water",
     supplies: [
       "White distilled vinegar, about 500 ml per treatment",
       "Food grade citric acid powder, or two fresh lemons",
@@ -3680,11 +3731,11 @@ export const posts: Post[] = [
         limitation: "Costs several times more per treatment than citric acid, which is often the same active ingredient."
       }
     ],
+    background: {
+      title: "Why limescale forms in kettles and what it does to performance",
+      body: "Limescale is the hard, chalky white deposit left behind when water containing dissolved calcium and magnesium minerals is heated. As water boils, the dissolved minerals precipitate out of solution and bond to the inner surfaces of the kettle, the heating element or base plate, and the walls of the chamber. Over time, these deposits build up into a thick, rough layer that is insoluble in plain water and impossible to remove by rinsing alone. The problem is not just cosmetic. A limescale-coated heating element has to work harder to transfer heat through the insulating mineral layer, which increases electricity use and slows boiling. Flakes also break off and float into your drinks, adding a metallic, bitter edge to tea and coffee. In hard water areas, a kettle used daily can accumulate a visible crust within two to four weeks. Understanding that limescale is a chemical deposit rather than a dirt buildup is the key to choosing the right removal method: you need an acid to dissolve it, not a scrub to remove it. That single fact is also why scrubbing does damage, since it scratches without removing much."
+    },
     steps: [
-      {
-        title: "Why limescale forms in kettles and what it does to performance",
-        body: "Limescale is the hard, chalky white deposit left behind when water containing dissolved calcium and magnesium minerals is heated. As water boils, the dissolved minerals precipitate out of solution and bond to the inner surfaces of the kettle, the heating element or base plate, and the walls of the chamber. Over time, these deposits build up into a thick, rough layer that is insoluble in plain water and impossible to remove by rinsing alone. The problem is not just cosmetic. A limescale-coated heating element has to work harder to transfer heat through the insulating mineral layer, which increases electricity use and slows boiling. Flakes also break off and float into your drinks, adding a metallic, bitter edge to tea and coffee. In hard water areas, a kettle used daily can accumulate a visible crust within two to four weeks. Understanding that limescale is a chemical deposit rather than a dirt buildup is the key to choosing the right removal method: you need an acid to dissolve it, not a scrub to remove it. That single fact is also why scrubbing does damage, since it scratches without removing much."
-      },
       {
         title: "Check what your kettle is made of before choosing an acid",
         body: "The method that suits a stainless steel kettle is not automatically the right one for glass or plastic, and this is the step most articles skip entirely. Stainless interiors tolerate all three acids well and are the most forgiving. Glass is equally tolerant but shows every remaining speck, so expect to need a second pass for cosmetic reasons rather than functional ones. Plastic interiors are the fussy case: they hold smells, which is why a vinegar treatment in a plastic kettle can still be detectable after three rinse boils, and citric acid is the better choice there for that reason alone. Then there are the parts that are not the interior at all. Rubber seals around the lid and the water gauge, and any exposed aluminum, are what manufacturers have in mind when their manuals warn against vinegar, because acetic acid degrades both over repeated use. Check the manual before your first descale, not after. If yours specifies a descaler and you would rather not buy one, citric acid is usually the same active ingredient at a fraction of the price. {{box:impresa-descaler}}"
@@ -3774,12 +3825,13 @@ export const posts: Post[] = [
     excerpt:
       "My wooden cutting board had knife grooves that smelled like old garlic and a corner stain I had given up on. After testing every method I could find across three different boards over a month, I found a cleaning sequence that works genuinely well and a conditioning routine that keeps wood boards looking new for years. The mistakes most people make are the ones that crack and warp boards permanently.",
     coverImage: "/uploads/how-to-clean-a-wooden-cutting-board.jpg",
+    coverAlt: "A wooden cutting board sprinkled with coarse salt and a squeezed lemon half, with a jar of salt and a brush beside it",
     supplies: ["Coarse kosher salt", "Lemon", "Dish soap (Dawn)", "White vinegar", "Hydrogen peroxide (3%)", "Baking soda", "Food-grade mineral oil", "Soft scrub brush", "Microfiber cloth"],
+    background: {
+      title: "Why wooden cutting boards need different care than plastic boards",
+      body: "Wooden cutting boards are fundamentally different from plastic boards in how they interact with water, cleaning agents, and bacteria. Wood is a porous material that swells when it absorbs water and contracts as it dries, which is why wooden boards warp, crack, and split when exposed to excess moisture repeatedly. Unlike plastic, wood cannot be put in a dishwasher or submerged in water without damaging the board's structure. However, wood has a natural advantage over plastic in food safety: certain hardwoods contain antimicrobial compounds in their grain structure that inhibit bacterial growth at the surface and within the pores to a meaningful degree. Studies comparing plastic and wood boards have found that bacteria introduced onto wooden board surfaces die off more rapidly than on plastic, partly because the wood fibers draw bacteria inward away from the surface where they dehydrate and die in the dry interior. This natural property is worth preserving, which means using gentle cleaning agents that do not strip or denature the wood's natural compounds. The goal of cleaning a wooden cutting board is not to sanitize it the way you would sanitize a hard nonporous surface, but to remove food debris, neutralize odors, and periodically address bacteria in knife grooves where food particles compress and accumulate."
+    },
     steps: [
-      {
-        title: "Why wooden cutting boards need different care than plastic boards",
-        body: "Wooden cutting boards are fundamentally different from plastic boards in how they interact with water, cleaning agents, and bacteria. Wood is a porous material that swells when it absorbs water and contracts as it dries, which is why wooden boards warp, crack, and split when exposed to excess moisture repeatedly. Unlike plastic, wood cannot be put in a dishwasher or submerged in water without damaging the board's structure. However, wood has a natural advantage over plastic in food safety: certain hardwoods contain antimicrobial compounds in their grain structure that inhibit bacterial growth at the surface and within the pores to a meaningful degree. Studies comparing plastic and wood boards have found that bacteria introduced onto wooden board surfaces die off more rapidly than on plastic, partly because the wood fibers draw bacteria inward away from the surface where they dehydrate and die in the dry interior. This natural property is worth preserving, which means using gentle cleaning agents that do not strip or denature the wood's natural compounds. The goal of cleaning a wooden cutting board is not to sanitize it the way you would sanitize a hard nonporous surface, but to remove food debris, neutralize odors, and periodically address bacteria in knife grooves where food particles compress and accumulate."
-      },
       {
         title: "The salt and lemon scrub for daily freshening and deodorizing",
         body: "The salt and lemon scrub is one of the oldest and most effective methods for maintaining a wooden cutting board between deeper cleaning sessions, and it works through two complementary mechanisms. Coarse kosher salt acts as a gentle mechanical abrasive that lifts food residue, stray fibers, and superficial stains from the wood grain without scratching the surface the way commercial abrasive cleaners would. The citric acid in lemon juice simultaneously breaks down staining compounds, kills surface bacteria, and neutralizes the odor molecules from garlic, onion, raw fish, and meat that absorb into the top layer of the wood. Sprinkle a generous layer of coarse kosher salt across the entire surface of the board. Cut a lemon in half and use the cut face of the lemon as a scrubbing tool, pressing it firmly and scrubbing in circular motions across the entire board surface. The salt crystals and lemon juice combine into an abrasive, acidic slurry that penetrates slightly into the grain. Continue scrubbing for two to three minutes, paying extra attention to dark stained areas and knife groove zones where odor and residue concentrate. Let the slurry sit on the board for five minutes, then scrape it off with a bench scraper or the edge of a clean butter knife and rinse quickly under cold running water before wiping dry immediately. This method is safe to perform every day and takes under five minutes."
@@ -3855,6 +3907,7 @@ export const posts: Post[] = [
     excerpt:
       "Laundry that comes out smelling flat, musty, or like nothing at all is usually the result of two habits that work against each other: too much detergent, which leaves residue that traps odor, and a machine that never dries out between loads. Here is what genuinely produces lasting freshness, why fabric softener makes the problem worse rather than better, and the two mistakes quietly ruining every load.",
     coverImage: "/uploads/how-to-make-laundry-smell-good-after-washing.jpg",
+    coverAlt: "Hands pulling a white towel from a front-loading washer in a bright laundry room",
     supplies: [
       "White vinegar",
       "Baking soda",
@@ -3866,11 +3919,11 @@ export const posts: Post[] = [
       "Mesh laundry bags",
       "Airtight storage bins"
     ],
+    background: {
+      title: "Understand why clean laundry stops smelling good after washing",
+      body: "Laundry that smells flat or musty after washing is almost always caused by one of three things: detergent residue building up inside fabric fibers, clothes sitting wet in the drum too long before drying, or a washing machine interior that has developed a mildew problem that transfers onto every load. Detergent residue is the most common and least understood cause. When too much detergent is used or the machine runs a short cycle, undissolved soap particles embed in the fabric weave and attract moisture between wears, creating a stale or sour smell that gets worse after each subsequent wash instead of better. The smell is often described as slightly sour, flat, or like old water rather than clean. Understanding which cause applies to your laundry is the first step before choosing a method, because the fix for detergent residue is different from the fix for machine mildew or dried protein stains from sweat. If the machine itself is the cause, a washing machine cleaner tablet run through an empty hot cycle once a month clears the film that keeps souring every load. {{box:affresh-tablets}}"
+    },
     steps: [
-      {
-        title: "Understand why clean laundry stops smelling good after washing",
-        body: "Laundry that smells flat or musty after washing is almost always caused by one of three things: detergent residue building up inside fabric fibers, clothes sitting wet in the drum too long before drying, or a washing machine interior that has developed a mildew problem that transfers onto every load. Detergent residue is the most common and least understood cause. When too much detergent is used or the machine runs a short cycle, undissolved soap particles embed in the fabric weave and attract moisture between wears, creating a stale or sour smell that gets worse after each subsequent wash instead of better. The smell is often described as slightly sour, flat, or like old water rather than clean. Understanding which cause applies to your laundry is the first step before choosing a method, because the fix for detergent residue is different from the fix for machine mildew or dried protein stains from sweat. If the machine itself is the cause, a washing machine cleaner tablet run through an empty hot cycle once a month clears the film that keeps souring every load. {{box:affresh-tablets}}"
-      },
       {
         title: "Method 1 White vinegar rinse for neutralizing odors",
         body: "White vinegar is the most effective natural odor neutralizer for laundry because its acetic acid breaks down the alkaline residue left behind by detergent and fabric softener, which is the primary cause of flat or stale-smelling clothes. Add half a cup of undiluted white vinegar to the fabric softener compartment before starting your wash. The vinegar releases during the rinse cycle, neutralizing detergent residue in the fabric at exactly the right moment. Do not worry about your clothes smelling like vinegar after washing because the scent fully dissipates as the fabric dries, leaving no residual odor of any kind. For loads with a pre-existing musty smell from storage or delayed drying, soak the items in a large basin with one cup of vinegar and cold water for 30 minutes before putting them in the wash. The extended acid contact breaks down the mildew compounds embedded in the fiber before the machine cycle begins. This vinegar presoak combined with a normal wash cycle with vinegar in the rinse compartment is the most comprehensive odor-reset method available without commercial products."
@@ -3942,6 +3995,7 @@ export const posts: Post[] = [
     excerpt:
       "White mold blooms on stored leather are a humidity problem rather than a dirt problem, and the usual instinct, scrubbing with soap and water, drives the spores deeper into the hide and strips its oils. Here is what removes the mold completely without damaging the leather, in what order, and the conditioning and storage step that stops it coming back.",
     coverImage: "/uploads/how-to-clean-leather-mold-safely.jpg",
+    coverAlt: "Blue-gloved hands wiping a brown leather bag with a white cloth",
     supplies: [
       "Rubbing alcohol (70%)",
       "White vinegar",
@@ -3954,11 +4008,11 @@ export const posts: Post[] = [
       "Protective gloves",
       "Silica gel packets"
     ],
+    background: {
+      title: "Understand what causes mold on leather surfaces",
+      body: "Leather develops mold for a specific set of reasons that are all related to moisture and air circulation. Leather is an organic material with a porous surface that absorbs and releases moisture slowly, making it vulnerable to mold growth when stored in environments with humidity above 60 percent. Mold spores are always present in household air and settle on all surfaces, but they only germinate and grow when the surface provides both moisture and an organic food source. Leather provides both: it absorbs ambient moisture and contains the natural oils and tanning compounds that mold species use for nutrition. The most common scenario is leather stored in a closet, storage unit, or bag during a humid season without airflow. Mold typically appears first in seams, under straps, and in creased areas where moisture concentrates and air movement is lowest. The white or gray fuzzy growth that appears is an active mold colony producing spores, and it must be removed carefully to avoid spreading live spores to other surfaces in the area."
+    },
     steps: [
-      {
-        title: "Understand what causes mold on leather surfaces",
-        body: "Leather develops mold for a specific set of reasons that are all related to moisture and air circulation. Leather is an organic material with a porous surface that absorbs and releases moisture slowly, making it vulnerable to mold growth when stored in environments with humidity above 60 percent. Mold spores are always present in household air and settle on all surfaces, but they only germinate and grow when the surface provides both moisture and an organic food source. Leather provides both: it absorbs ambient moisture and contains the natural oils and tanning compounds that mold species use for nutrition. The most common scenario is leather stored in a closet, storage unit, or bag during a humid season without airflow. Mold typically appears first in seams, under straps, and in creased areas where moisture concentrates and air movement is lowest. The white or gray fuzzy growth that appears is an active mold colony producing spores, and it must be removed carefully to avoid spreading live spores to other surfaces in the area."
-      },
       {
         title: "Method 1 Rubbing alcohol spot treatment for surface mold",
         body: "Rubbing alcohol at 70 percent concentration is the fastest and most immediately effective treatment for surface mold on leather. It kills mold spores on contact without requiring extended dwell time and evaporates quickly enough that it does not saturate or damage the leather surface the way water-based cleaners can. Dampen a soft microfiber cloth lightly with 70 percent isopropyl alcohol. Do not soak the cloth. Wipe the moldy area with light, even pressure following a single direction rather than scrubbing back and forth. The mold will transfer onto the cloth. Fold the cloth to a clean section after each wipe to avoid redistributing spores back onto the leather. Let the surface air dry for five minutes. Check whether mold remains and repeat if necessary. Always test on a small hidden area first because alcohol can slightly darken or dry certain leather finishes, particularly on very light or natural-tan leather. After treatment, condition the leather to restore the oils that the alcohol may have slightly depleted. This method is best for fresh, light surface mold that has not penetrated into the leather grain."
@@ -4056,6 +4110,7 @@ export const posts: Post[] = [
     excerpt:
       "A kitchen sponge is warm, permanently damp and full of food, which is close to a perfect environment for bacteria, and rinsing it under the tap does very little about that. Of the five methods people reach for, the ones that work share a single feature: they get the inside of the sponge hot, or wet with a real disinfectant, for long enough to matter. The ones that do not work fail for the same reason in reverse. Here is each method with the actual technique, ranked by how much it does, plus the more uncomfortable point that none of it lasts long and what to do about that.",
     coverImage: "/uploads/how-to-sterilize-kitchen-sponge.jpg",
+    coverAlt: "A yellow kitchen sponge in a glass bowl of water inside a steaming microwave",
     supplies: [
       "A microwave safe bowl, deep enough to submerge a sponge",
       "A small saucepan and tongs, for the boiling method",
@@ -4066,11 +4121,11 @@ export const posts: Post[] = [
       "A sponge holder or clip that lets air reach all sides",
       "Replacement sponges, because they are the actual answer"
     ],
+    background: {
+      title: "Why a sponge becomes a problem in the first place",
+      body: "Four conditions drive bacterial growth: moisture, food, warmth and surface area. A kitchen sponge supplies all four better than almost anything else in a house. It holds water for hours in a structure designed to hold water. It collects food particles every time it wipes a plate. It sits at room temperature, often in a warm kitchen. And because it is a foam full of pores, the surface area inside it is enormous compared to its size, so there is far more space for growth than the outside suggests. That last point is the one that explains everything else on this page. When people rinse a sponge under a hot tap, they are cleaning the outside of a structure whose problem is on the inside. The water is not hot enough to do anything biological, it does not stay in contact long, and it never reaches the interior. A rinse removes visible food and makes the sponge feel clean, which is a real but purely cosmetic result. That gap between how a sponge feels and what is in it is why this topic exists."
+    },
     steps: [
-      {
-        title: "Why a sponge becomes a problem in the first place",
-        body: "Four conditions drive bacterial growth: moisture, food, warmth and surface area. A kitchen sponge supplies all four better than almost anything else in a house. It holds water for hours in a structure designed to hold water. It collects food particles every time it wipes a plate. It sits at room temperature, often in a warm kitchen. And because it is a foam full of pores, the surface area inside it is enormous compared to its size, so there is far more space for growth than the outside suggests. That last point is the one that explains everything else on this page. When people rinse a sponge under a hot tap, they are cleaning the outside of a structure whose problem is on the inside. The water is not hot enough to do anything biological, it does not stay in contact long, and it never reaches the interior. A rinse removes visible food and makes the sponge feel clean, which is a real but purely cosmetic result. That gap between how a sponge feels and what is in it is why this topic exists."
-      },
       {
         title: "What sterilizing can and cannot mean in a kitchen",
         body: "Worth being straight about the word, because the honest version makes the rest of the advice easier to follow. Sterilizing means eliminating all microorganisms, and it takes equipment like an autoclave. Nothing you do at a kitchen sink will sterilize anything. What the methods below actually do is reduce the bacterial population substantially, and the good ones do it well enough to matter for how the sponge smells and how much it transfers onto the next surface it touches. That distinction is not pedantry. It changes the conclusion. If a sponge could be sterilized, cleaning it would be a complete solution and you would keep the same one indefinitely. Because it can only be knocked back, cleaning is a maintenance measure between replacements rather than a substitute for replacing it. Anyone promising otherwise is selling something. Treat the methods here as a way to keep a sponge acceptable for its short working life, not as a way to extend that life forever."
@@ -4165,6 +4220,7 @@ export const posts: Post[] = [
     excerpt:
       "A plastic shower curtain liner builds up soap scum, mildew, and pink Serratia bacteria faster than almost any other bathroom surface, and most people throw theirs out long before it needs replacing. There are two ways to clean one, a bathtub hand wash and a washing machine cycle, and the right choice depends on the liner material rather than on how dirty it is. Here is how each works, which liners tolerate which, and the mistakes that destroy a liner instead of cleaning it.",
     coverImage: "/uploads/how-to-clean-plastic-shower-curtain-liner-by-hand-and-in-a-washer.jpg",
+    coverAlt: "Hands scrubbing a clear plastic shower curtain liner with a sponge in a bathtub of soapy water",
     supplies: [
       "Plastic shower curtain liner",
       "Warm water",
@@ -4237,6 +4293,7 @@ export const posts: Post[] = [
     excerpt:
       "The ketchup-on-copper trick sounds like nonsense and is actually straightforward chemistry: the acetic and citric acid in tomato dissolve copper oxide, and the tomato solids give just enough abrasion to lift it away. That explains why it is startling on copper and brass, useful on cast iron, and outright damaging on several other surfaces. Here is what ketchup cleans well, the surfaces it ruins, and the technique that gets a showroom shine in under five minutes.",
     coverImage: "/uploads/how-to-clean-with-ketchup.jpg",
+    coverAlt: "Two copper pots coated in ketchup on a kitchen counter, shown side by side, one still dull and one shined",
     supplies: [
       "Plain ketchup",
       "Soft microfiber cloths",
@@ -4246,11 +4303,11 @@ export const posts: Post[] = [
       "Dry buffing cloth",
       "Rubber gloves"
     ],
+    background: {
+      title: "Why ketchup actually cleans tarnished metal",
+      body: "Ketchup is not a gimmick on copper and brass. The cleaning power comes from three ingredients working at the same time. The acetic acid from the vinegar and the citric acid from the tomatoes both dissolve the dark copper oxide layer that tarnish is made of. The natural sugars and salt act as a very gentle abrasive that physically lifts the loosened oxide off the metal. The thick paste consistency holds all of these against the surface long enough for the chemistry to finish, which is why a thin liquid acid like straight vinegar runs off and gives a less even result. Use plain regular ketchup with no added mustard, no chunky tomato pieces, no spicy varieties. The fancy versions have particles that scratch soft metals like copper. A basic store brand bottle works just as well as a name brand for cleaning."
+    },
     steps: [
-      {
-        title: "Why ketchup actually cleans tarnished metal",
-        body: "Ketchup is not a gimmick on copper and brass. The cleaning power comes from three ingredients working at the same time. The acetic acid from the vinegar and the citric acid from the tomatoes both dissolve the dark copper oxide layer that tarnish is made of. The natural sugars and salt act as a very gentle abrasive that physically lifts the loosened oxide off the metal. The thick paste consistency holds all of these against the surface long enough for the chemistry to finish, which is why a thin liquid acid like straight vinegar runs off and gives a less even result. Use plain regular ketchup with no added mustard, no chunky tomato pieces, no spicy varieties. The fancy versions have particles that scratch soft metals like copper. A basic store brand bottle works just as well as a name brand for cleaning."
-      },
       {
         title: "Polish tarnished copper pots and pans",
         body: "Squeeze a generous tablespoon of plain ketchup directly onto the tarnished area of a copper pan. Use a soft microfiber cloth to spread it into a thin even layer covering every dark spot. Let the ketchup sit on the metal for five minutes. You will see the dark tarnish begin to lift visibly underneath the red coating as the acids work. After the dwell time, wipe the ketchup off in firm circular motions with the same cloth. The tarnish comes off with the ketchup and the copper underneath is bright pink and clean. Rinse the pan thoroughly under warm running water to remove every trace of ketchup, then dry it immediately with a clean towel and buff with a second dry microfiber cloth to bring up the high shine. Any ketchup left on the surface will dry into a sticky film that traps new tarnish, so the rinse and dry step is not optional."
@@ -4316,6 +4373,7 @@ export const posts: Post[] = [
     excerpt:
       "I rescued a thrift store cast iron skillet that looked beyond saving and ran the same restoration process on a neglected family pan that had not been deep cleaned in two years. Both came back to a smooth jet black cooking surface in under an hour. Here is the exact sequence that strips the burnt buildup, reseasons the pan correctly, and the mistakes that ruin a cast iron skillet permanently.",
     coverImage: "/uploads/how-to-deep-clean-a-cast-iron-skillet.jpg",
+    coverAlt: "A hand scrubbing a cast iron skillet with a brush and coarse salt at a kitchen sink",
     supplies: [
       "Coarse kosher salt",
       "Stiff scrub brush or chainmail scrubber",
@@ -4416,6 +4474,7 @@ export const posts: Post[] = [
     excerpt:
       "Baseboards are the thing you notice in someone else's house and stop seeing in your own. Then a low sun comes through the window at four in the afternoon and there is a gray line running the length of the room. The job itself is not hard, but it is easy to do in a way that costs an hour, wrecks your knees, and leaves the trim looking patchier than before you started. Here is what actually gets them clean, which finish you have and why that changes the method, and the two popular tricks that quietly damage paint.",
     coverImage: "/uploads/how-to-clean-baseboards.jpg",
+    coverAlt: "A person wiping white baseboards along a hardwood floor with a cloth and a bucket in a sunny living room",
     beforeAfter: {
       src: "/before-after/baseboards.jpg",
       alt: "A dusty scuffed baseboard beside the same baseboard cleaned white",
@@ -4435,11 +4494,11 @@ export const posts: Post[] = [
       "Cotton swabs for corners",
       "A dry towel for the floor edge"
     ],
+    background: {
+      title: "Why baseboards collect more than the wall above them",
+      body: "Baseboards are the only part of a wall with a horizontal ledge, and that ledge sits at the exact height where dust settles out of the air. Air currents through a room carry fine particles along the floor, they slow at the wall, and whatever they are carrying drops onto the top edge of the trim. Add static in dry air, which holds fine dust against painted surfaces, and the result is a line of gray that builds evenly along the whole length rather than in patches. Two consequences follow from that. The dirt on top of the trim is loose dust and comes off dry, while the dirt on the face is usually scuffing, splashes, and mop marks that need liquid. They are two different jobs on one piece of wood, and treating the whole thing as one wet wipe is why baseboards often look worse afterward."
+    },
     steps: [
-      {
-        title: "Why baseboards collect more than the wall above them",
-        body: "Baseboards are the only part of a wall with a horizontal ledge, and that ledge sits at the exact height where dust settles out of the air. Air currents through a room carry fine particles along the floor, they slow at the wall, and whatever they are carrying drops onto the top edge of the trim. Add static in dry air, which holds fine dust against painted surfaces, and the result is a line of gray that builds evenly along the whole length rather than in patches. Two consequences follow from that. The dirt on top of the trim is loose dust and comes off dry, while the dirt on the face is usually scuffing, splashes, and mop marks that need liquid. They are two different jobs on one piece of wood, and treating the whole thing as one wet wipe is why baseboards often look worse afterward."
-      },
       {
         title: "Work out which finish you have before you pick a cleaner",
         body: "This is the step that decides everything else, and almost no guide leads with it. Painted trim in matte or flat finish is the most delicate: it holds dirt, and rubbing it burnishes the surface into a shiny patch that will not go away. Satin and semi-gloss paint, which is what most modern baseboards use, is much more robust and takes a damp cloth happily. Stained and varnished wood does not want water sitting on it and does not want anything alkaline. Vinyl or PVC trim tolerates almost anything. The one to identify carefully is MDF, which is what a great many painted baseboards actually are underneath, and MDF swells irreversibly if water reaches the core through a chip or an unpainted cut end. The tell is the cut end at a doorway: a fine, uniform, cardboard-like edge means MDF, visible wood grain means timber. If it is MDF, everything below still applies, but your cloth needs to be barely damp rather than wet, and any chipped spot should stay dry."
@@ -4544,6 +4603,7 @@ export const posts: Post[] = [
     excerpt:
       "I traced the persistent sewer smell in our guest bathroom to a slow drain that looked clean from the top but was coated with a thick black biofilm two inches down. After testing every popular drain cleaning method on the same drain over a month, the foaming baking soda and vinegar combination beat the chemical drain cleaners on speed, smell, and safety. Here is the exact step by step that eliminates bathroom drain odor in under thirty minutes and the maintenance routine that keeps it from coming back.",
     coverImage: "/uploads/how-to-clean-a-bathroom-drain-that-smells.jpg",
+    coverAlt: "Two views of a bathroom drain, first with baking soda poured in and then fizzing after vinegar is added",
     supplies: [
       "Baking soda",
       "White vinegar",
@@ -4678,6 +4738,7 @@ export const posts: Post[] = [
     excerpt:
       "There is a chair in the room, and it has not been a chair in months. It is where clean laundry goes to wait. The nightstand has three water glasses on it, the closet holds clothes in two sizes you no longer wear, and every time you think about fixing it the job feels too big to start on a Saturday. It is not too big. A bedroom is mostly one afternoon of sorting plus one habit afterward. What follows is the order to work in, the decision rules that stop you stalling on individual objects, the four categories that eat the most time, and the step most people skip, which is the one that decides whether the room stays clear.",
     coverImage: "/uploads/how-to-declutter-your-room.jpg",
+    coverAlt: "A tidy bedroom with a made bed, a nightstand lamp and a round rug",
     beforeAfter: {
       src: "/before-after/living-room.jpg",
       alt: "A living room buried in clutter beside the same room cleared and tidy",
@@ -4814,6 +4875,7 @@ export const posts: Post[] = [
     excerpt:
       "Most popular outdoor fly remedies fail for a reason you can predict from how flies actually behave, and the cheapest approach is the one that works best. Flies are weak fliers, so moving air beats every spray, candle, and folk remedy on the list, including the water filled bag that has no mechanism behind it at all. Here is the combination that keeps an outdoor dining area genuinely fly free, and the mistakes that draw flies in faster than you can swat them.",
     coverImage: "/uploads/how-to-keep-flies-away-outdoors.jpg",
+    coverAlt: "An outdoor dining table with potted herbs, candles and a drink, set in a green garden",
     supplies: [
       "Fresh basil and mint plants in pots",
       "Citronella candles or torches",
@@ -4903,6 +4965,7 @@ export const posts: Post[] = [
     excerpt:
       "Most household food waste is not a shopping problem, it is a visibility and temperature problem. Food gets pushed to the back of a shelf that runs at the wrong temperature for it, and you find it a week after it turned. The fix is not better Tupperware, it is a deliberate zone system that puts every food where it keeps longest and where you will actually see it before it expires. Here is the zone by zone method, the temperature science behind why standard refrigerator advice ruins half your produce, and the weekly fifteen minute routine that keeps the system running on its own.",
     coverImage: "/uploads/how-to-organize-your-refrigerator.jpg",
+    coverAlt: "An open refrigerator with food sorted into clear labeled bins and drawers",
     printable: {
       id: "how-to-organize-your-refrigerator",
       title: "Free Printable: The Refrigerator Zone Map",
@@ -5003,6 +5066,7 @@ export const posts: Post[] = [
     excerpt:
       "Rage cleaning is the unofficial productivity hack therapists quietly love, and there is a repeatable structure underneath it that turns adrenaline into a finished kitchen, a stripped bed, and a vacuumed living room in under ninety minutes. The structure works because of a hard time box, a sequence that front-loads visible progress, and a rule that stops you deliberating over individual objects. Here is the playbook, and the mistakes that turn a rage clean into a bigger mess.",
     coverImage: "/uploads/how-to-rage-clean.jpg",
+    coverAlt: "A woman wiping down open kitchen shelves of dishes with a cloth",
     beforeAfter: {
       src: "/before-after/living-room.jpg",
       alt: "A living room buried in clutter beside the same room cleared and tidy",
@@ -5091,6 +5155,8 @@ export const posts: Post[] = [
     excerpt:
       "Socks do not vanish. They end up in about eight identifiable places, and once you know what those are, the problem stops being a mystery and becomes a short list of things to check and one habit to change. Most of the loss does not even happen inside the machine, which is why searching the drum never turns much up. The bigger reason a sock drawer degrades over years is quieter than loss: pairs get broken one at a time by wear and never get closed out. Here is where they actually go, the single change that prevents most of it, and what to do with the orphans you already have.",
     coverImage: "/uploads/how-to-stop-losing-socks-in-the-washing-machine.jpg",
+    coverAlt: "A blue laundry basket piled with clothes and socks against a white wall",
+    pinImage: "/uploads/how-to-stop-losing-socks-in-the-washing-machine.jpg",
     supplies: [
       "Two or three small mesh laundry bags with zips rather than drawstrings",
       "A small open bin or basket for unmatched socks",
@@ -5099,11 +5165,11 @@ export const posts: Post[] = [
       "A flashlight, for the gasket and behind the machines",
       "A yardstick or a long thin reach tool, for under the appliances"
     ],
+    background: {
+      title: "Where socks actually go, in order of likelihood",
+      body: "Nothing here is mysterious and none of it requires a theory. Socks end up in a short list of physical places, and you can check every one of them in about ten minutes. Clinging to another garment by static, which is the most common of all: inside a sleeve, inside a trouser leg, in a hoodie pocket, and above all inside a duvet cover or a fitted sheet, which act like nets. Caught in the fold of a front loader door gasket. Down beside or under the drum lip in a top loader, or wedged under the agitator. In the drain pump filter, if the sock was small enough to get past the drum. On the floor behind or underneath the machines, dropped during the transfer from washer to dryer. Still in the hamper, under everything else, because it never went in the load at all. Never in the laundry in the first place, so under a bed, in a shoe, in a gym bag or in the car. And finally, thrown out alone when it wore through, which breaks the pair without anybody registering it as a loss."
+    },
     steps: [
-      {
-        title: "Where socks actually go, in order of likelihood",
-        body: "Nothing here is mysterious and none of it requires a theory. Socks end up in a short list of physical places, and you can check every one of them in about ten minutes. Clinging to another garment by static, which is the most common of all: inside a sleeve, inside a trouser leg, in a hoodie pocket, and above all inside a duvet cover or a fitted sheet, which act like nets. Caught in the fold of a front loader door gasket. Down beside or under the drum lip in a top loader, or wedged under the agitator. In the drain pump filter, if the sock was small enough to get past the drum. On the floor behind or underneath the machines, dropped during the transfer from washer to dryer. Still in the hamper, under everything else, because it never went in the load at all. Never in the laundry in the first place, so under a bed, in a shoe, in a gym bag or in the car. And finally, thrown out alone when it wore through, which breaks the pair without anybody registering it as a loss."
-      },
       {
         title: "Use one small mesh bag for socks and nothing else",
         body: "If you only change one thing, change this. A zipped mesh bag kept in the laundry area, that socks go into as they come off, solves several of the routes above at once. Socks cannot cling to a duvet cover if they are inside a bag. They cannot reach the gasket fold, the drum lip or the drain filter. They cannot be dropped behind the machine during the transfer, because the whole bag moves as one object. And they arrive out of the dryer already gathered, which removes the sorting stage where singles get separated from their partner and set aside. Choose zips over drawstrings, because drawstrings work loose in a wash and a bag that opens mid cycle is no bag at all. Do not overfill it, since a densely packed bag stops water and detergent circulating and the socks come out less clean. Two thirds full is about right, which for most households means one bag per person rather than one bag for the family."
@@ -5197,6 +5263,7 @@ export const posts: Post[] = [
     excerpt:
       "A showerhead that has not been descaled in a couple of years can lose a large share of its flow to limescale, and the fix is an overnight vinegar soak rather than a replacement. Here is the method, the surface specific variations for chrome, brushed nickel, and oil rubbed bronze, and the mistakes that ruin a finish.",
     coverImage: "/uploads/how-to-clean-a-showerhead.jpg",
+    coverAlt: "Black and white close-up of a chrome showerhead and shower arm",
     beforeAfter: {
       src: "/before-after/showerhead.jpg",
       alt: "A showerhead crusted with limescale above the same showerhead running clear",
@@ -5254,6 +5321,8 @@ export const posts: Post[] = [
     excerpt:
       "My front-loader had a musty smell I'd been masking with scented detergent for almost a year. One Saturday morning I finally pulled back the rubber gasket and was genuinely horrified by what I found. Here's the exact two-cycle method that eliminated the smell in a single afternoon, the parts most people never clean, and how the steps differ between top-loaders and front-loaders.",
     coverImage: "/uploads/how-to-clean-a-washing-machine.jpg",
+    coverAlt: "Vinegar being poured into a washing machine drum, under the words How to Clean a Washing Machine",
+    pinImage: "/uploads/how-to-clean-a-washing-machine.jpg",
     beforeAfter: {
       src: "/before-after/washing-machine.jpg",
       alt: "A washing machine streaked with rust and mold above the same machine cleaned white",
@@ -5271,8 +5340,8 @@ export const posts: Post[] = [
       "Spray bottle",
       "Dish soap (a few drops)"
     ],
+    background: { title: "Why your washing machine smells even though it washes things", body: "I assumed for years that an appliance that runs hot water and detergent through itself dozens of times a month couldn't possibly be dirty. I was wrong, and the longer I waited the worse it got. Three things build up inside every washing machine and none of them get touched by a normal wash cycle: undissolved detergent and fabric softener residue, which forms a sticky film on the drum and the inside of the door seal; mineral scale from hard water, which collects in hoses and on the heating element; and biofilm, a thin layer of bacteria and mold that grows on any wet surface that never gets a chance to dry completely. The combination produces the musty, slightly sour smell that gradually transfers to your laundry no matter how much detergent you use. Front-loaders are far more prone to this than top-loaders because they hold water in the rubber door gasket between cycles and the drum sits in a permanently damp environment. If you can smell your washing machine when you open the door, this guide is for you. A proper deep clean takes about ninety minutes of mostly hands-off time and the difference in the laundry coming out the next day is immediate." },
     steps: [
-      { title: "Why your washing machine smells even though it washes things", body: "I assumed for years that an appliance that runs hot water and detergent through itself dozens of times a month couldn't possibly be dirty. I was wrong, and the longer I waited the worse it got. Three things build up inside every washing machine and none of them get touched by a normal wash cycle: undissolved detergent and fabric softener residue, which forms a sticky film on the drum and the inside of the door seal; mineral scale from hard water, which collects in hoses and on the heating element; and biofilm, a thin layer of bacteria and mold that grows on any wet surface that never gets a chance to dry completely. The combination produces the musty, slightly sour smell that gradually transfers to your laundry no matter how much detergent you use. Front-loaders are far more prone to this than top-loaders because they hold water in the rubber door gasket between cycles and the drum sits in a permanently damp environment. If you can smell your washing machine when you open the door, this guide is for you. A proper deep clean takes about ninety minutes of mostly hands-off time and the difference in the laundry coming out the next day is immediate." },
       { title: "Front-loader vs top-loader: the rules are different", body: "Read this section before you start, because the wrong method on the wrong machine wastes a cycle. Front-loaders need attention on the rubber door gasket, the detergent drawer, and the drain filter (yes, you have one, more on that in step seven). The smell almost always starts in the gasket and migrates from there. Run cycles with the door propped open afterward so it can dry. Top-loaders need attention on the underside of the lid, the fabric softener and bleach dispensers, and the agitator column if you have one. The smell on top-loaders is usually milder because the drum dries faster between cycles, but the dispenser cups and the area under the lid get genuinely disgusting if no one ever wipes them. High-efficiency (HE) top-loaders without a center agitator behave more like front-loaders and benefit from the gasket-style wipe-down even though they technically don't have a gasket. Use hot water and an empty cycle for both machine types. Never run cleaning cycles with anything in the drum, including the small amount of laundry you might be tempted to add to 'save a load.' The vinegar and baking soda need full contact with the drum surface to do their job." },
       { title: "Clean the rubber door gasket (the single biggest smell source)", body: "On a front-loader, pull the rubber door gasket gently back with a gloved finger and look at the underside of the lip and the channel behind it. If you've never cleaned this before, expect to find black mildew streaks, lint, hair, coins, and possibly the missing sock you've been blaming the dryer for. Mix a spray bottle with one cup of warm water, half a cup of white vinegar, and three drops of dish soap. Spray the gasket generously, working your way around the entire circle, and lift the rubber back at each position to spray underneath. Let it sit for five minutes. Then take an old toothbrush and scrub firmly along the underside of the lip, the channel behind it, and the lower curve where water pools when the door is closed. Wipe everything out with a microfiber cloth, then go around once more with a clean damp cloth. The black streaks that don't come off on the first pass are usually established mold colonies that have grown into the rubber. For those, soak a paper towel in undiluted vinegar, press it against the affected area, and leave it in place for one hour before scrubbing again. Two applications nearly always clear what one does not. Top-loader users can skip the gasket but should wipe the underside of the lid and the rim of the drum opening with the same spray now while you're already set up." },
       { title: "Run a hot empty cycle with two cups of white vinegar", body: "With the drum completely empty, pour two cups of white distilled vinegar directly into the drum (not the detergent drawer). Select the hottest, longest cycle your machine offers, typically called 'Whites,' 'Sanitize,' or 'Clean Washer' depending on the model. Front-loaders with a dedicated 'Tub Clean' or 'Drum Clean' cycle should use that one. Start the cycle and let it run all the way through. The hot water dissolves the vinegar through every internal hose, the drum, the heating element, and the drain pump. Acetic acid breaks down mineral scale, dissolves soap residue, and kills most of the bacterial film that causes the smell. This is the heavy-lift cycle and you should expect a noticeable vinegar smell while it runs (which dissipates within an hour of the cycle ending). Do not add bleach or any other product to this cycle. Vinegar plus bleach produces toxic chlorine gas, and even residual bleach left in the dispenser from previous loads can react. If you've been using bleach regularly, run a quick plain hot rinse cycle first to flush the system before adding vinegar." },
@@ -5315,6 +5384,7 @@ export const posts: Post[] = [
     excerpt:
       "The first 24 hours after you confirm bed bugs are the most important window in the entire treatment timeline. What you do tonight decides whether the infestation stays contained to one bed or spreads to the rest of the house by the weekend. Here is the exact first response plan that buys you time, kills the most accessible bugs immediately, and sets up the longer multi week protocol for success.",
     coverImage: "/uploads/how-to-get-rid-of-bed-bugs-fast.jpg",
+    coverAlt: "Bed bugs and dark spots along the seam of a white mattress",
     supplies: [
       "Heavy duty plastic trash bags",
       "Vacuum with crevice tool",
@@ -5368,6 +5438,7 @@ export const posts: Post[] = [
     excerpt:
       "I diced two large onions for a stew on a Sunday and the smell was still hanging in the curtains on Tuesday. After timing four different deodorizing methods over a real onion-cooking session, here is the order that actually clears the air fastest and the mistakes that just spread the smell to other rooms.",
     coverImage: "/uploads/how-to-get-onions-smell-out-of-the-house.jpg",
+    coverAlt: "A pot simmering on a gas stove beside an open window, with onion skins on a cutting board",
     supplies: [
       "White vinegar",
       "Baking soda",
@@ -5473,6 +5544,7 @@ export const posts: Post[] = [
     excerpt:
       "A plunger is the one tool in the bathroom that handles the dirtiest job in the house and almost never gets cleaned itself. After timing this routine on a real plunger that had been used four times since the last cleaning, here is the order that actually sanitizes both the cup and the handle without splashing and the mistakes that just move bacteria around.",
     coverImage: "/uploads/how-to-deep-clean-a-plunger.jpg",
+    coverAlt: "A wooden-handled plunger standing in a bathtub, with a scrub brush and yellow gloves on the tub edge",
     beforeAfter: {
       src: "/before-after/plunger.jpg",
       alt: "A plunger caked in dried waste beside the same plunger cleaned back to bare rubber and wood",
@@ -5586,6 +5658,7 @@ export const posts: Post[] = [
     excerpt:
       "Cinnamon is the most forgiving home scent in the kitchen aromatic family. It pairs with morning coffee, with afternoon baking, and with evening tea without ever clashing. After running four different cinnamon methods through a real two-story home for a full week, here is the layered routine that fills every room evenly and the mistakes that leave the upstairs untouched.",
     coverImage: "/uploads/how-to-make-your-entire-home-smell-like-cinnamon.jpg",
+    coverAlt: "A pot of cinnamon sticks and orange slices simmering on a stove next to a tray of spices and a reed diffuser",
     supplies: [
       "Cinnamon sticks",
       "Ground cinnamon",
@@ -5692,6 +5765,7 @@ export const posts: Post[] = [
     excerpt:
       "I roasted three whole heads of garlic for a Sunday pasta and the smell was still clinging to the dish towels two days later. After timing the methods that actually cleared the air against the ones that only spread the smell, here is the order that worked fastest and the mistakes that kept the garlic ghost hanging around until midweek.",
     coverImage: "/uploads/how-to-get-garlic-smell-out-of-the-house.jpg",
+    coverAlt: "A pot on a gas stove with garlic cloves on a board, in a kitchen with an open window and sheer curtains",
     supplies: [
       "White vinegar",
       "Baking soda",
@@ -5797,6 +5871,7 @@ export const posts: Post[] = [
     excerpt:
       "I pan-fried salmon on a Friday and the smell was still greeting me at the front door on Sunday afternoon. Fish odor behaves differently from onion and garlic, so the usual tricks only get you halfway. Here is the routine that actually cleared the air, in the order that worked fastest, and the mistakes that let the smell soak into the whole house.",
     coverImage: "/uploads/how-to-get-fish-smell-out-of-the-house.jpg",
+    coverAlt: "A frying pan of fish on a stove beside an open window, with bowls of vinegar and lemon nearby",
     supplies: [
       "White vinegar",
       "Baking soda",
@@ -5903,6 +5978,7 @@ export const posts: Post[] = [
     excerpt:
       "I deep-fried a batch of chicken on a Saturday and the heavy fried-oil smell was still hanging in the kitchen and the hallway on Monday. Grease smell is oilier and stickier than any other cooking odor, so it clings to walls and cabinets instead of just the air. Here is the routine that actually cleared it, in the order that worked, and the mistakes that left a greasy film re-releasing the smell for days.",
     coverImage: "/uploads/how-to-get-cooking-grease-smell-out-of-the-house.jpg",
+    coverAlt: "A stove under a range hood with an open window, and a spray bottle and cloth on the tiled backsplash",
     supplies: [
       "White vinegar",
       "Baking soda",
@@ -6007,6 +6083,7 @@ export const posts: Post[] = [
     excerpt:
       "My robot vacuum started leaving faint gray streaks on the kitchen tile, getting stuck on the same rug edge every run, and giving off a faint dusty smell when it docked. None of that was a broken machine, it was a maintenance problem. Here is the full cleaning routine in the order that fixed each symptom, plus the parts almost everyone forgets until the motor strains.",
     coverImage: "/uploads/how-to-clean-a-robot-vacuum.jpg",
+    coverAlt: "A robot vacuum on a hardwood floor next to its removed brush roll, dustbin and cleaning tools",
     supplies: [
       "Cleaning comb or seam ripper",
       "Small soft brush (old toothbrush)",
@@ -6100,6 +6177,7 @@ export const posts: Post[] = [
     excerpt:
       "My humidifier was leaving a fine white film on the nightstand, the tank had developed a pink slimy ring at the waterline, and the mist had picked up a faint musty smell that filled the bedroom overnight. Each of those is a different problem with a different fix. Here is how to clean a humidifier properly, descale it, and stop all three from coming back.",
     coverImage: "/uploads/how-to-clean-a-humidifier.jpg",
+    coverAlt: "A humidifier with its tank lifted off, beside bottles of vinegar and peroxide and a brush on a counter",
     beforeAfter: {
       src: "/before-after/humidifier.jpg",
       alt: "A humidifier tank and base coated in white mineral scale beside the same parts cleaned clear",
@@ -6200,6 +6278,7 @@ export const posts: Post[] = [
     excerpt:
       "My insulated bottle had developed a smell that survived the dishwasher, and the straw and the silicone gasket in the lid were the real culprits, not the bottle itself. Rinsing with water does almost nothing to the biofilm that causes bottle funk. Here is the routine that actually got the smell out, ranked by how well each method worked on the parts that trap the most grime.",
     coverImage: "/uploads/how-to-clean-a-reusable-water-bottle.jpg",
+    coverAlt: "A stainless steel water bottle with its lid parts and a bottle brush beside a box of baking soda and a bottle of vinegar at a sink",
     supplies: [
       "Baking soda",
       "White vinegar",
@@ -6288,6 +6367,7 @@ export const posts: Post[] = [
     excerpt:
       "A cluttered desk quietly costs close to half an hour a day, spent looking for a pen that works, fishing a charging cable out of a tangle, and clearing a spot just big enough for a coffee cup. The fix is not a fancy organizer system. It was a one afternoon reset that gave every item one home and pulled everything I do not use weekly off the desktop. Here is the exact step by step routine that cleared my surface for good and the daily habit that kept it that way.",
     coverImage: "/uploads/how-to-organize-your-office-desk.jpg",
+    coverAlt: "A gray desk with an open drawer organizer, a lamp, a laptop and a notebook",
     supplies: [
       "Two empty boxes or laundry baskets",
       "Trash bag and a recycling bag",
@@ -6384,6 +6464,7 @@ export const posts: Post[] = [
     excerpt:
       "I used to dread cleaning the closet because every attempt ended with clothes piled on the bed, a sore back, and a closet that looked almost exactly the same when I gave up at midnight. The fix was breaking the job into the right order, dusting and wiping before sorting and reorganizing rather than the other way around. Here is the exact top to bottom method that left my closet genuinely clean and easier to use, plus the weekly five minute habit that keeps it that way without ever needing another full reset.",
     coverImage: "/uploads/how-to-clean-your-closet.jpg",
+    coverAlt: "A walk-in closet with clothes on hangers, a shoe rack and a vacuum on the floor",
     supplies: [
       "Microfiber cloths",
       "All-purpose cleaner or a vinegar and water spray",
@@ -6484,6 +6565,7 @@ export const posts: Post[] = [
     excerpt:
       "I noticed a gray halo of dust forming on the ceiling around every supply vent in our house and a faint stale smell coming through the bedroom register every time the air conditioner kicked on. Both were the same problem: the vents and the air handler around them had not been cleaned in years, and the system was blowing the buildup straight into the room. Here is the safe step by step way to clean an AC vent properly, what to do about the duct beyond it, and the monthly habit that keeps the dust halo from ever coming back.",
     coverImage: "/uploads/how-to-clean-an-ac-vent.jpg",
+    coverAlt: "A stepladder under an open ceiling vent, with the vent cover soaking in a tub of soapy water and a brush beside it",
     supplies: [
       "Sturdy step ladder",
       "Screwdriver (matching the vent screws)",
@@ -6580,6 +6662,7 @@ export const posts: Post[] = [
     tags: ["kitchen", "odor control", "deep clean"],
     excerpt: "Fruit flies do not go away because you swatted a few. They go away when you find and destroy the wet, fermenting spot they are breeding in, and I learned that the hard way over one very buggy August. Here is the exact routine that cleared mine in about four days: the vinegar trap that actually works, the drain and disposal cleaning most people skip, and the habits that keep them from coming back.",
     coverImage: "/uploads/how-to-get-rid-of-fruit-flies-fast.jpg",
+    coverAlt: "A glass vinegar trap on a kitchen counter beside a bowl of bananas and apples near the sink",
     supplies: ["Apple cider vinegar (about 1 cup total)", "Liquid dish soap", "Plastic wrap and a rubber band, or a small jar", "A funnel made from paper (optional)", "White vinegar (1 to 2 cups)", "Baking soda (about 1 cup)", "A stiff bottle brush or drain brush", "Boiling water (a full kettle)", "Enzyme drain cleaner (optional but helpful)", "Trash bags with a tight seal", "Dish soap and hot water for surfaces", "A flashlight for inspecting drains and crevices", "Fine mesh sink strainer", "Airtight containers or a bowl with a lid for produce"],
     steps: [
       { title: "Understand what you are actually fighting before you set a single trap", body: "The first thing I got wrong was thinking the flies buzzing around my fruit bowl were the problem. They are not. They are the symptom. A female fruit fly lays around 500 eggs in her short life, and she lays them on any moist, fermenting, organic film she can find. That means the eggs and larvae are hidden somewhere, and killing the adults you can see does almost nothing to the population. This is why people set a trap, catch a dozen flies, feel victorious, and then find twenty more the next morning. The generation you did not see just matured. Understanding this changed my whole approach. My job was not to swat flies. It was to hunt for the breeding site and destroy it while simultaneously trapping the adults so they stop reproducing. The common breeding spots, in my experience, are overripe produce, the sink drain and garbage disposal, the recycling bin with a splash of soda or beer in the bottom of a can, a mop that stayed damp, and the little puddle under the dish rack. Honest note: you will not get instant results. Anyone promising you a fly free kitchen in an hour is selling something. The adult flies live one to two weeks, and the eggs already laid will keep hatching for a few days. A realistic timeline is three to five days of consistent effort. Set that expectation now so you do not give up on day two when it looks like nothing changed." },
@@ -6627,6 +6710,7 @@ export const posts: Post[] = [
     tags: ["kitchen", "deep clean", "routine"],
     excerpt: "My coffee started tasting sour and thin, and the culprit was a coffee maker I had never actually cleaned. Here is how I descale drip machines and Keurigs with white vinegar, when a commercial descaler is worth it, and how I keep the reservoir from growing anything unpleasant.",
     coverImage: "/uploads/how-to-clean-a-coffee-maker.jpg",
+    coverAlt: "A drip coffee maker and a Keurig on a kitchen counter with a bottle of vinegar and a measuring cup",
     supplies: ["Plain white vinegar (distilled, 5% acidity)", "Commercial descaling solution (optional, for Keurig or aluminum boilers)", "Fresh cool water for rinse cycles", "Dish soap (a mild, unscented liquid)", "A soft bottle brush or old toothbrush", "A paperclip or the Keurig cleaning needle tool", "Microfiber cloths", "A clean carafe or large measuring cup", "Baking soda (for stubborn carafe stains)"],
     steps: [
       { title: "Figure out why your coffee suddenly tastes off", body: "Before I touched any vinegar, I wanted to understand what I was actually fighting, because coffee going sour or flat is almost never the beans. Three things build up inside a machine at the same time. First is mineral scale, the chalky white crust that hard water leaves behind on the heating element and inside the tubing. That scale drops the water temperature the machine can reach, and underbrewed coffee at a low temperature tastes sour and weak. Second is oily coffee residue, called coffee oils or rancid lipids, that coats the carafe, the basket, and the shower head. Those oils go rancid over a week or two and add a bitter, stale edge that no rinse of the mug fixes. Third, and this is the one people miss, is mold and bacteria in the reservoir. The water tank stays damp and dark, and on a Keurig the reservoir almost never fully drains, so it is a small standing pond. If you have ever seen pink or black slime near the tank seam, that is biofilm. When I finally pulled my reservoir out and looked at the corners with a flashlight, I understood why my morning cup tasted like a locker room. Troubleshooting note: if your coffee tastes sour but the machine is clean and fairly new, check the water itself and the grind, but nine times out of ten with an older machine it is scale plus rancid oil. Honest observation: descaling fixes temperature and flow, but it does almost nothing for rancid oils, so you need both an acid step and a soap step. Most single method guides only do one." },
@@ -6673,6 +6757,7 @@ export const posts: Post[] = [
     tags: ["deep clean", "laundry", "quick wins"],
     excerpt: "White sneakers pick up scuffs and gray grime fast, and the trick to getting them white again is matching your method to the material. Here is how I clean white canvas, leather, and mesh sneakers, plus soles, laces, and yellowing, without wrecking them.",
     coverImage: "/uploads/how-to-clean-white-sneakers.jpg",
+    coverAlt: "A pair of white sneakers on a cloth with a toothbrush, a bowl of water and a box of baking soda",
     supplies: ["Soft toothbrush and a medium stiff scrub brush", "Microfiber cloths and a couple of clean rags", "Mild dish soap or gentle laundry detergent", "Baking soda", "White vinegar", "Magic eraser (melamine sponge)", "Leather cleaner and leather conditioner (for leather pairs)", "A stain remover safe for mesh, or an oxygen based cleaner that is chlorine free", "Two small bowls for mixing", "Old towels for drying", "Optional: sneaker protector spray"],
     steps: [
       { title: "Start by figuring out what your sneakers are actually made of", body: "Before I touch water to any white shoe, I flip it over and look hard at the upper. This one step decides everything else, because canvas, leather, and mesh all react differently, and the method that saves one will ruin another. White canvas like Converse Chuck Taylors or Vans is woven cotton, so it can take a real scrub and even a soak. White leather (think Air Force 1s or Stan Smiths) is coated and does not want to be soaked, or the material stiffens and cracks. Mesh and knit running shoes, like a lot of Nikes and Adidas Primeknit, are delicate and grab dirt deep in the weave, so aggressive scrubbing frays them. Check the tongue tag for any care note, though most sneakers give you nothing useful there. Run your fingernail lightly across the toe: smooth and slightly rubbery means leather or synthetic leather, fabric texture means canvas or mesh. I keep three mental buckets and treat each pair accordingly. If your shoe mixes materials, and many do, with a leather toe cap and a mesh body, plan to clean each section with its own method rather than blasting the whole thing one way. The honest truth is that skipping this step is why people end up with stiff, water stained, or yellowed shoes. Two minutes of looking saves you an hour of regret. Once you know your material, gather your supplies for that bucket and lay down an old towel to work on." },
@@ -6723,6 +6808,7 @@ export const posts: Post[] = [
     ],
     "excerpt": "Ceiling fan blades collect a thick felt of dust that rains down the second you wipe them the wrong way. Here is the pillowcase method I use to trap every bit of that dust, plus how to cut through sticky kitchen grease film and keep the blades clean for months.",
     "coverImage": "/uploads/how-to-clean-ceiling-fan-blades.jpg",
+    "coverAlt": "A hand sliding a pillowcase over a ceiling fan blade in a living room",
     "supplies": [
       "An old cotton pillowcase (the single most useful tool here)",
       "Two microfiber cloths",
@@ -6834,6 +6920,7 @@ export const posts: Post[] = [
     ],
     "excerpt": "Window and sliding door tracks collect a black paste of dust, grit, and dead bugs that most people never touch. Here is the dry first, then baking soda and vinegar method I use to get tracks genuinely clean, clear the drainage holes, and keep sliding doors gliding.",
     "coverImage": "/uploads/how-to-clean-window-and-door-tracks.jpg",
+    "coverAlt": "A dirty sliding window track with a spray bottle, a toothbrush and cotton swabs beside it",
     "supplies": [
       "A vacuum with a crevice or brush attachment",
       "Baking soda",
@@ -6946,6 +7033,7 @@ export const posts: Post[] = [
     ],
     "excerpt": "Microfiber couches look great until they get a water ring or a set in stain, and cleaning them the wrong way leaves permanent marks. Here is how to read the cleaning code, use rubbing alcohol the right way on S coded suede microfiber, and fix those water stains that make people panic.",
     "coverImage": "/uploads/how-to-clean-a-microfiber-couch.jpg",
+    "coverAlt": "A beige microfiber couch with a bottle of rubbing alcohol, a white sponge and a brush on the cushion",
     "supplies": [
       "Rubbing alcohol (isopropyl) in a spray bottle, for S coded microfiber",
       "A white or natural colored sponge (never a dyed one)",
@@ -7083,6 +7171,7 @@ export const posts: Post[] = [
     excerpt:
       "Rats are a building problem wearing a pest costume. They are inside because something is letting them in and something is feeding them, and until both of those change, killing the ones currently in the house just makes room for the next ones. That is why traps on their own tend to work for about two weeks. This covers telling rats from mice, reading the house for the routes they already use, why the first two or three nights of trapping should not involve a set trap at all, what poison actually costs you indoors, and how to clean up droppings without turning a rodent problem into a health one.",
     coverImage: "/uploads/how-to-get-rid-of-rats-in-your-house.jpg",
+    coverAlt: "The inside of a cabinet under a sink with a snap trap, steel wool, blue gloves and a flashlight on the floor",
     beforeAfter: {
       src: "/before-after/rats-room.jpg",
       alt: "A room floor strewn with rats, droppings and debris beside the same room cleared out and the floor refinished",
@@ -7237,6 +7326,7 @@ export const posts: Post[] = [
     excerpt:
       "A dryer that needs two cycles to finish one load is not wearing out. It is choking on lint, and the duct behind it is the part almost nobody cleans. This walks through what kind of duct you have, the warning signs worth acting on, how to brush the full run rather than just vacuuming the end you can see, and where the job stops being a weekend task and starts being a call to a technician.",
     coverImage: "/uploads/how-to-clean-a-dryer-vent.jpg",
+    coverAlt: "A dryer pulled from the wall with the flexible duct detached, and a pile of lint and a vent brush on the floor",
     beforeAfter: {
       src: "/before-after/dryer-vent.jpg",
       alt: "A dryer duct opening in a wall packed solid with grey lint beside the same opening cleared back to bare metal",
@@ -7301,6 +7391,7 @@ export const posts: Post[] = [
     excerpt:
       "Hosting Thanksgiving is really two jobs. There is the cooking, and then there is getting your house ready for a dozen people who will use your bathroom, open your fridge, and absolutely notice your baseboards. The mistake most people make is trying to clean everything in the two days before, right when the kitchen needs them most. The fix is simple: spread the work across two weeks, do the deep cleaning early because it stays clean longer than you think, and save only the quick refresh jobs for the final 48 hours. Here is the exact plan, room by room and day by day, with the whole thing condensed into a checklist at the end.",
     coverImage: "/uploads/thanksgiving-cleaning-checklist.jpg",
+    coverAlt: "A kitchen counter with a small pumpkin and a stack of dishes by the sink, with a dining table set in the background",
     beforeAfter: {
       src: "/before-after/thanksgiving-kitchen.jpg",
       alt: "Split illustration of the same kitchen and dining room, cluttered with dishes, a streaked fridge and a bare table on the left, and wiped counters, a shining fridge and a table set for Thanksgiving on the right",
@@ -7372,6 +7463,7 @@ export const posts: Post[] = [
     excerpt:
       "The uncomfortable truth about hosting is that you stop seeing your own house. You walk past the same light switch five times a day and never notice it has gone grey around the edges. Your guests are seeing everything for the first time, and they are sitting still, at eye level, with nothing to do but look around. None of these forgotten spots take long to clean. Most are under five minutes. Work through the list once and your clean house becomes an actually clean house, just in time for everyone you know to show up for the holidays.",
     coverImage: "/uploads/things-youre-forgetting-to-clean.jpg",
+    coverAlt: "A gray sofa under a ceiling fan in a bright living room, with a wooden step stool in front",
     beforeAfter: {
       src: "/before-after/forgotten-spots.jpg",
       alt: "Split illustration of the same entryway and living room, dusty and scuffed on the left and clean on the right, with close ups of a light switch plate, a fan blade, a baseboard, a remote control and a doormat",

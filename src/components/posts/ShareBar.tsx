@@ -1,13 +1,16 @@
 "use client";
 
 import { useMemo } from "react";
+import { PinterestSaveButton } from "@/components/posts/PinterestSave";
 
 type ShareBarProps = {
   title: string;
   slug: string;
+  /** Path under /public of the image Pinterest should pin. */
+  image: string;
 };
 
-export function ShareBar({ title, slug }: ShareBarProps) {
+export function ShareBar({ title, slug, image }: ShareBarProps) {
   const encoded = encodeURIComponent(title);
   const url = useMemo(() => {
     if (typeof window === "undefined") {
@@ -17,7 +20,8 @@ export function ShareBar({ title, slug }: ShareBarProps) {
   }, [slug]);
 
   return (
-    <div className="flex items-center gap-2">
+    <div className="flex flex-wrap items-center gap-2">
+      <PinterestSaveButton slug={slug} title={title} image={image} />
       <a
         className="inline-flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-medium transition-all duration-200"
         style={{ background: "var(--surface)", border: "1px solid var(--border)", color: "var(--text-secondary)" }}

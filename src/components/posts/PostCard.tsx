@@ -55,7 +55,7 @@ export function PostCard({ post, featured, trending }: PostCardProps) {
       <div className="relative overflow-hidden">
         <Image
           src={post.coverImage}
-          alt=""
+          alt={post.title}
           width={900}
           height={600}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

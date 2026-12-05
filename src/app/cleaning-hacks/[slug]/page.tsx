@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Check, Clock, ListChecks } from "lucide-react";
+import { Check, Clock, Info, ListChecks } from "lucide-react";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Container } from "@/components/layout/Container";
 import { PostTOC } from "@/components/posts/PostTOC";
@@ -15,6 +15,8 @@ import { renderInlineLinks, renderStepBody, stripBoxTokens } from "@/lib/inline-
 import { SafetyNote } from "@/components/posts/SafetyNote";
 import { ShareBar } from "@/components/posts/ShareBar";
 import { SaveHackButton } from "@/components/posts/SaveHackButton";
+import { FollowOnPinterest, PinterestSaveButton } from "@/components/posts/PinterestSave";
+import { NewsletterSignup } from "@/components/newsletter/NewsletterSignup";
 import { RelatedGuides } from "@/components/posts/RelatedGuides";
 import { PostGrid } from "@/components/posts/PostGrid";
 import { ViewTracker } from "@/components/posts/ViewTracker";
@@ -57,6 +59,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   // Prefer a tight, keyword-front-loaded search snippet (~155 chars) when one
   // exists. Fall back to the longer on-page excerpt otherwise.
   const description = seoDescriptions[post.slug] ?? post.excerpt;
+  // Only a real content edit sets dateUpdated (see Post type), so article:modified_time
+  // is emitted only when it is later than the publish date.
+  const modifiedTime = post.dateUpdated && post.dateUpdated > post.datePublished ? `${post.dateUpdated}T00:00:00Z` : undefined;
 
   return {
     // Use `absolute` so Next.js's root `title.template` ("%s | TryCleaningHacks")
@@ -70,10 +75,15 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       description,
       url,
       siteName: SITE_NAME,
-      images: [{ url: post.coverImage, width: 1200, height: 630, alt: post.coverAlt ?? post.title }],
+      images: [
+        { url: post.coverImage, width: 1200, height: 630, alt: post.coverAlt ?? post.title },
+        // The tall 2:3 Pin image is listed second, so og:image stays the cover.
+        ...(post.pinImage ? [{ url: post.pinImage, width: 1000, height: 1500, alt: post.coverAlt ?? post.title }] : []),
+      ],
       locale: "en_US",
       type: "article",
       publishedTime: `${post.datePublished}T00:00:00Z`,
+      ...(modifiedTime ? { modifiedTime } : {}),
       authors: [post.author ?? "Fredler Pierre-Louis"],
     },
     twitter: {
@@ -177,6 +187,7 @@ export default function PostDetailPage({ params }: { params: { slug: string } })
                       postUrl={`/cleaning-hacks/${post.slug}`}
                     />
                   )}
+                  {!post.printable?.afterSteps && <NewsletterSignup className="" compact />}
 
       </>
     ),
@@ -316,7 +327,7 @@ export default function PostDetailPage({ params }: { params: { slug: string } })
                 timeZone: "UTC",
               })}
             </time>
-            {post.dateUpdated && post.dateUpdated !== post.datePublished && (
+            {post.dateUpdated && post.dateUpdated > post.datePublished && (
               <>
                 <span aria-hidden>•</span>
                 <span>
@@ -349,6 +360,7 @@ export default function PostDetailPage({ params }: { params: { slug: string } })
                 sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px"
                 className="object-cover"
               />
+              <PinterestSaveButton slug={post.slug} title={post.title} image={post.pinImage ?? post.coverImage} variant="overlay" />
             </div>
             <figcaption
               className="px-4 py-2 text-xs"
@@ -385,7 +397,7 @@ export default function PostDetailPage({ params }: { params: { slug: string } })
               "@type": "Article",
               headline: post.title,
               description: post.excerpt,
-              image: `${SITE_URL}${post.coverImage}`,
+              image: post.pinImage ? [`${SITE_URL}${post.coverImage}`, `${SITE_URL}${post.pinImage}`] : `${SITE_URL}${post.coverImage}`,
               datePublished: `${post.datePublished}T00:00:00Z`,
               dateModified: `${post.dateUpdated ?? post.datePublished}T00:00:00Z`,
               inLanguage: "en",
@@ -461,7 +473,7 @@ export default function PostDetailPage({ params }: { params: { slug: string } })
           {/* Action bar */}
           <div className="mb-10 mt-8 flex flex-wrap items-center gap-3 rounded-xl px-5 py-3" style={{ background: "var(--surface)", border: "1px solid var(--border)" }}>
             <SaveHackButton slug={post.slug} variant="full" />
-            <ShareBar title={post.title} slug={post.slug} />
+            <ShareBar title={post.title} slug={post.slug} image={post.pinImage ?? post.coverImage} />
           </div>
 
           <div className="grid gap-10 lg:grid-cols-[1fr_300px]">
@@ -506,6 +518,17 @@ export default function PostDetailPage({ params }: { params: { slug: string } })
                       );
                     })}
                   </ul>
+                </section>
+              )}
+
+              {/* Background explanation (moved out of step 1 so every step is an action) */}
+              {post.background && (
+                <section id={titleToId(post.background.title)} className="rounded-xl p-6" style={{ background: "var(--surface)", border: "1px solid var(--border)" }}>
+                  <h2 className="flex items-center gap-2 text-xl font-semibold" style={{ color: "var(--text)" }}>
+                    <Info className="h-5 w-5 text-teal-700 dark:text-teal-400" aria-hidden="true" />
+                    {post.background.title}
+                  </h2>
+                  <div className="mt-3 space-y-3">{renderStepBody(post.background.body, "text-[15px] leading-7", { color: "var(--text-secondary)" })}</div>
                 </section>
               )}
 
@@ -614,6 +637,13 @@ export default function PostDetailPage({ params }: { params: { slug: string } })
               <RelatedGuides posts={linkedPosts} />
 
               <SafetyNote notes={post.safetyNotes} />
+
+              <NewsletterSignup className="" compact />
+
+              <div className="flex flex-wrap items-center gap-3 text-sm" style={{ color: "var(--text-secondary)" }}>
+                <span>More hacks like this one, every week:</span>
+                <FollowOnPinterest />
+              </div>
 
               {/* FAQ renders via orderedSections */}
             </div>

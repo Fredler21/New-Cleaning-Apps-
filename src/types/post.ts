@@ -164,8 +164,21 @@ export type Post = {
    * is what older posts rely on.
    */
   coverAlt?: string;
+  /**
+   * Optional tall 1000x1500 (2:3) image for Pinterest, under /public. When set,
+   * the Pinterest save buttons pin this image and it is added to the page's
+   * image metadata. The on-page hero and og:image keep using `coverImage`.
+   */
+  pinImage?: string;
   supplies: string[];
   steps: PostStep[];
+  /**
+   * Background explanation that used to sit at the top of `steps` ("Why your
+   * air fryer gets so dirty"). It renders as its own short section above
+   * "What You'll Need", so step 1 is always an action and the HowTo schema
+   * steps match the visible steps.
+   */
+  background?: PostStep;
   proTips: string[];
   safetyNotes: string[];
   faqs?: PostFAQ[];
